@@ -1,0 +1,15 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+	  <BaseOutputPath>C:\Users\laxit-pc\source\repos\CourierDeliverySystem\output</BaseOutputPath>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\..\..\building-blocks\Common\Common.csproj" />
+    <ProjectReference Include="..\..\..\building-blocks\SharedKernel\SharedKernel.csproj" />
+  </ItemGroup>
+
+</Project>

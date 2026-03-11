@@ -1,0 +1,512 @@
+2026-03-08 14:37:35.994 +05:30 [DBG] [] RequestId: -, PreviousRequestId: -
+Unable to extract configuration for key: X-Forwarded-By and value: Courier.ApiGateway your configuration file is incorrect
+2026-03-08 14:37:36.088 +05:30 [DBG] [] RequestId: -, PreviousRequestId: -
+Unable to extract configuration for key: X-Gateway-Version and value: 1.0 your configuration file is incorrect
+2026-03-08 14:37:36.137 +05:30 [DBG] [] RequestId: -, PreviousRequestId: -
+Unable to extract configuration for key: X-Forwarded-By and value: Courier.ApiGateway your configuration file is incorrect
+2026-03-08 14:37:36.141 +05:30 [DBG] [] RequestId: -, PreviousRequestId: -
+Unable to extract configuration for key: X-Forwarded-By and value: Courier.ApiGateway your configuration file is incorrect
+2026-03-08 14:37:36.142 +05:30 [DBG] [] RequestId: -, PreviousRequestId: -
+Unable to extract configuration for key: X-Forwarded-By and value: Courier.ApiGateway your configuration file is incorrect
+2026-03-08 14:37:36.144 +05:30 [DBG] [] RequestId: -, PreviousRequestId: -
+Unable to extract configuration for key: X-Forwarded-By and value: Courier.ApiGateway your configuration file is incorrect
+2026-03-08 14:37:36.144 +05:30 [DBG] [] RequestId: -, PreviousRequestId: -
+Unable to extract configuration for key: X-Forwarded-By and value: Courier.ApiGateway your configuration file is incorrect
+2026-03-08 14:37:36.145 +05:30 [DBG] [] RequestId: -, PreviousRequestId: -
+Unable to extract configuration for key: X-Forwarded-By and value: Courier.ApiGateway your configuration file is incorrect
+2026-03-08 14:37:36.146 +05:30 [DBG] [] RequestId: -, PreviousRequestId: -
+Unable to extract configuration for key: X-Forwarded-By and value: Courier.ApiGateway your configuration file is incorrect
+2026-03-08 14:37:36.148 +05:30 [DBG] [] RequestId: -, PreviousRequestId: -
+Unable to extract configuration for key: X-Forwarded-By and value: Courier.ApiGateway your configuration file is incorrect
+2026-03-08 14:37:36.149 +05:30 [DBG] [] RequestId: -, PreviousRequestId: -
+Unable to extract configuration for key: X-Forwarded-By and value: Courier.ApiGateway your configuration file is incorrect
+2026-03-08 14:37:36.149 +05:30 [DBG] [] RequestId: -, PreviousRequestId: -
+Unable to extract configuration for key: X-Forwarded-By and value: Courier.ApiGateway your configuration file is incorrect
+2026-03-08 14:37:36.150 +05:30 [DBG] [] RequestId: -, PreviousRequestId: -
+Unable to extract configuration for key: X-Forwarded-By and value: Courier.ApiGateway your configuration file is incorrect
+2026-03-08 14:37:36.152 +05:30 [DBG] [] RequestId: -, PreviousRequestId: -
+Unable to extract configuration for key: X-Forwarded-By and value: Courier.ApiGateway your configuration file is incorrect
+2026-03-08 14:37:36.153 +05:30 [DBG] [] RequestId: -, PreviousRequestId: -
+Unable to extract configuration for key: X-Forwarded-By and value: Courier.ApiGateway your configuration file is incorrect
+2026-03-08 14:37:36.154 +05:30 [DBG] [] RequestId: -, PreviousRequestId: -
+Unable to extract configuration for key: X-Forwarded-By and value: Courier.ApiGateway your configuration file is incorrect
+2026-03-08 14:37:36.155 +05:30 [DBG] [] RequestId: -, PreviousRequestId: -
+Unable to extract configuration for key: X-Forwarded-By and value: Courier.ApiGateway your configuration file is incorrect
+2026-03-08 14:37:36.156 +05:30 [DBG] [] RequestId: -, PreviousRequestId: -
+Unable to extract configuration for key: X-Forwarded-By and value: Courier.ApiGateway your configuration file is incorrect
+2026-03-08 14:37:36.158 +05:30 [DBG] [] RequestId: -, PreviousRequestId: -
+Unable to extract configuration for key: X-Forwarded-By and value: Courier.ApiGateway your configuration file is incorrect
+2026-03-08 14:37:36.159 +05:30 [DBG] [] RequestId: -, PreviousRequestId: -
+Unable to extract configuration for key: X-Forwarded-By and value: Courier.ApiGateway your configuration file is incorrect
+2026-03-08 14:37:36.160 +05:30 [DBG] [] RequestId: -, PreviousRequestId: -
+Unable to extract configuration for key: X-Forwarded-By and value: Courier.ApiGateway your configuration file is incorrect
+2026-03-08 14:37:36.161 +05:30 [DBG] [] RequestId: -, PreviousRequestId: -
+Unable to extract configuration for key: X-Forwarded-By and value: Courier.ApiGateway your configuration file is incorrect
+2026-03-08 14:37:36.162 +05:30 [DBG] [] RequestId: -, PreviousRequestId: -
+Unable to extract configuration for key: X-Forwarded-By and value: Courier.ApiGateway your configuration file is incorrect
+2026-03-08 14:37:36.163 +05:30 [DBG] [] RequestId: -, PreviousRequestId: -
+Unable to extract configuration for key: X-Forwarded-By and value: Courier.ApiGateway your configuration file is incorrect
+2026-03-08 14:37:36.164 +05:30 [DBG] [] RequestId: -, PreviousRequestId: -
+Unable to extract configuration for key: X-Forwarded-By and value: Courier.ApiGateway your configuration file is incorrect
+2026-03-08 14:37:36.165 +05:30 [DBG] [] RequestId: -, PreviousRequestId: -
+Unable to extract configuration for key: X-Forwarded-By and value: Courier.ApiGateway your configuration file is incorrect
+2026-03-08 14:37:36.166 +05:30 [DBG] [] RequestId: -, PreviousRequestId: -
+Unable to extract configuration for key: X-Forwarded-By and value: Courier.ApiGateway your configuration file is incorrect
+2026-03-08 14:37:37.210 +05:30 [INF] [] Request starting HTTP/2 GET https://localhost:44399/ - null null
+2026-03-08 14:37:37.825 +05:30 [INF] [3012995a45004a5f6f9b0004aa030d34] → GET /  CorrelationId=3012995a45004a5f6f9b0004aa030d34  Client=::1
+2026-03-08 14:37:37.916 +05:30 [DBG] [3012995a45004a5f6f9b0004aa030d34] RequestId: 3012995a45004a5f6f9b0004aa030d34, PreviousRequestId: -
+Ocelot pipeline started
+2026-03-08 14:37:37.944 +05:30 [DBG] [3012995a45004a5f6f9b0004aa030d34] RequestId: 3012995a45004a5f6f9b0004aa030d34, PreviousRequestId: -
+Upstream URL path: /
+2026-03-08 14:37:37.968 +05:30 [WRN] [3012995a45004a5f6f9b0004aa030d34] RequestId: 3012995a45004a5f6f9b0004aa030d34, PreviousRequestId: -
+DownstreamRouteFinderMiddleware setting pipeline errors because DownstreamRouteFinder returned the following ->
+UnableToFindDownstreamRouteError: Failed to match route configuration for upstream: GET /
+2026-03-08 14:37:37.970 +05:30 [WRN] [3012995a45004a5f6f9b0004aa030d34] RequestId: 3012995a45004a5f6f9b0004aa030d34, PreviousRequestId: -
+ResponderMiddleware found 1 error ->
+UnableToFindDownstreamRouteError: Failed to match route configuration for upstream: GET /
+Setting error response for request: GET /
+2026-03-08 14:37:37.975 +05:30 [DBG] [3012995a45004a5f6f9b0004aa030d34] RequestId: 3012995a45004a5f6f9b0004aa030d34, PreviousRequestId: -
+Ocelot pipeline finished
+2026-03-08 14:37:37.981 +05:30 [INF] [3012995a45004a5f6f9b0004aa030d34] HTTP GET / → 404  145.5ms
+2026-03-08 14:37:37.984 +05:30 [WRN] [3012995a45004a5f6f9b0004aa030d34] ← GET /  404  178ms  CorrelationId=3012995a45004a5f6f9b0004aa030d34
+2026-03-08 14:37:38.111 +05:30 [INF] [] Request finished HTTP/2 GET https://localhost:44399/ - 404 null null 906.3912ms
+2026-03-08 14:40:11.787 +05:30 [DBG] [] RequestId: -, PreviousRequestId: -
+Unable to extract configuration for key: X-Forwarded-By and value: Courier.ApiGateway your configuration file is incorrect
+2026-03-08 14:40:11.856 +05:30 [DBG] [] RequestId: -, PreviousRequestId: -
+Unable to extract configuration for key: X-Gateway-Version and value: 1.0 your configuration file is incorrect
+2026-03-08 14:40:11.890 +05:30 [DBG] [] RequestId: -, PreviousRequestId: -
+Unable to extract configuration for key: X-Forwarded-By and value: Courier.ApiGateway your configuration file is incorrect
+2026-03-08 14:40:11.893 +05:30 [DBG] [] RequestId: -, PreviousRequestId: -
+Unable to extract configuration for key: X-Forwarded-By and value: Courier.ApiGateway your configuration file is incorrect
+2026-03-08 14:40:11.894 +05:30 [DBG] [] RequestId: -, PreviousRequestId: -
+Unable to extract configuration for key: X-Forwarded-By and value: Courier.ApiGateway your configuration file is incorrect
+2026-03-08 14:40:11.895 +05:30 [DBG] [] RequestId: -, PreviousRequestId: -
+Unable to extract configuration for key: X-Forwarded-By and value: Courier.ApiGateway your configuration file is incorrect
+2026-03-08 14:40:11.896 +05:30 [DBG] [] RequestId: -, PreviousRequestId: -
+Unable to extract configuration for key: X-Forwarded-By and value: Courier.ApiGateway your configuration file is incorrect
+2026-03-08 14:40:11.897 +05:30 [DBG] [] RequestId: -, PreviousRequestId: -
+Unable to extract configuration for key: X-Forwarded-By and value: Courier.ApiGateway your configuration file is incorrect
+2026-03-08 14:40:11.897 +05:30 [DBG] [] RequestId: -, PreviousRequestId: -
+Unable to extract configuration for key: X-Forwarded-By and value: Courier.ApiGateway your configuration file is incorrect
+2026-03-08 14:40:11.899 +05:30 [DBG] [] RequestId: -, PreviousRequestId: -
+Unable to extract configuration for key: X-Forwarded-By and value: Courier.ApiGateway your configuration file is incorrect
+2026-03-08 14:40:11.899 +05:30 [DBG] [] RequestId: -, PreviousRequestId: -
+Unable to extract configuration for key: X-Forwarded-By and value: Courier.ApiGateway your configuration file is incorrect
+2026-03-08 14:40:11.900 +05:30 [DBG] [] RequestId: -, PreviousRequestId: -
+Unable to extract configuration for key: X-Forwarded-By and value: Courier.ApiGateway your configuration file is incorrect
+2026-03-08 14:40:11.900 +05:30 [DBG] [] RequestId: -, PreviousRequestId: -
+Unable to extract configuration for key: X-Forwarded-By and value: Courier.ApiGateway your configuration file is incorrect
+2026-03-08 14:40:11.901 +05:30 [DBG] [] RequestId: -, PreviousRequestId: -
+Unable to extract configuration for key: X-Forwarded-By and value: Courier.ApiGateway your configuration file is incorrect
+2026-03-08 14:40:11.901 +05:30 [DBG] [] RequestId: -, PreviousRequestId: -
+Unable to extract configuration for key: X-Forwarded-By and value: Courier.ApiGateway your configuration file is incorrect
+2026-03-08 14:40:11.902 +05:30 [DBG] [] RequestId: -, PreviousRequestId: -
+Unable to extract configuration for key: X-Forwarded-By and value: Courier.ApiGateway your configuration file is incorrect
+2026-03-08 14:40:11.902 +05:30 [DBG] [] RequestId: -, PreviousRequestId: -
+Unable to extract configuration for key: X-Forwarded-By and value: Courier.ApiGateway your configuration file is incorrect
+2026-03-08 14:40:11.903 +05:30 [DBG] [] RequestId: -, PreviousRequestId: -
+Unable to extract configuration for key: X-Forwarded-By and value: Courier.ApiGateway your configuration file is incorrect
+2026-03-08 14:40:11.904 +05:30 [DBG] [] RequestId: -, PreviousRequestId: -
+Unable to extract configuration for key: X-Forwarded-By and value: Courier.ApiGateway your configuration file is incorrect
+2026-03-08 14:40:11.904 +05:30 [DBG] [] RequestId: -, PreviousRequestId: -
+Unable to extract configuration for key: X-Forwarded-By and value: Courier.ApiGateway your configuration file is incorrect
+2026-03-08 14:40:11.905 +05:30 [DBG] [] RequestId: -, PreviousRequestId: -
+Unable to extract configuration for key: X-Forwarded-By and value: Courier.ApiGateway your configuration file is incorrect
+2026-03-08 14:40:11.905 +05:30 [DBG] [] RequestId: -, PreviousRequestId: -
+Unable to extract configuration for key: X-Forwarded-By and value: Courier.ApiGateway your configuration file is incorrect
+2026-03-08 14:40:11.906 +05:30 [DBG] [] RequestId: -, PreviousRequestId: -
+Unable to extract configuration for key: X-Forwarded-By and value: Courier.ApiGateway your configuration file is incorrect
+2026-03-08 14:40:11.907 +05:30 [DBG] [] RequestId: -, PreviousRequestId: -
+Unable to extract configuration for key: X-Forwarded-By and value: Courier.ApiGateway your configuration file is incorrect
+2026-03-08 14:40:11.907 +05:30 [DBG] [] RequestId: -, PreviousRequestId: -
+Unable to extract configuration for key: X-Forwarded-By and value: Courier.ApiGateway your configuration file is incorrect
+2026-03-08 14:40:11.908 +05:30 [DBG] [] RequestId: -, PreviousRequestId: -
+Unable to extract configuration for key: X-Forwarded-By and value: Courier.ApiGateway your configuration file is incorrect
+2026-03-08 14:40:11.909 +05:30 [DBG] [] RequestId: -, PreviousRequestId: -
+Unable to extract configuration for key: X-Forwarded-By and value: Courier.ApiGateway your configuration file is incorrect
+2026-03-08 14:40:12.839 +05:30 [INF] [] Request starting HTTP/2 GET https://localhost:44399/ - null null
+2026-03-08 14:40:13.214 +05:30 [INF] [33a027ab1b4f833b74b3a146f0da205d] → GET /  CorrelationId=33a027ab1b4f833b74b3a146f0da205d  Client=::1
+2026-03-08 14:40:13.266 +05:30 [DBG] [33a027ab1b4f833b74b3a146f0da205d] RequestId: 33a027ab1b4f833b74b3a146f0da205d, PreviousRequestId: -
+Ocelot pipeline started
+2026-03-08 14:40:13.281 +05:30 [DBG] [33a027ab1b4f833b74b3a146f0da205d] RequestId: 33a027ab1b4f833b74b3a146f0da205d, PreviousRequestId: -
+Upstream URL path: /
+2026-03-08 14:40:13.302 +05:30 [WRN] [33a027ab1b4f833b74b3a146f0da205d] RequestId: 33a027ab1b4f833b74b3a146f0da205d, PreviousRequestId: -
+DownstreamRouteFinderMiddleware setting pipeline errors because DownstreamRouteFinder returned the following ->
+UnableToFindDownstreamRouteError: Failed to match route configuration for upstream: GET /
+2026-03-08 14:40:13.304 +05:30 [WRN] [33a027ab1b4f833b74b3a146f0da205d] RequestId: 33a027ab1b4f833b74b3a146f0da205d, PreviousRequestId: -
+ResponderMiddleware found 1 error ->
+UnableToFindDownstreamRouteError: Failed to match route configuration for upstream: GET /
+Setting error response for request: GET /
+2026-03-08 14:40:13.310 +05:30 [DBG] [33a027ab1b4f833b74b3a146f0da205d] RequestId: 33a027ab1b4f833b74b3a146f0da205d, PreviousRequestId: -
+Ocelot pipeline finished
+2026-03-08 14:40:13.315 +05:30 [INF] [33a027ab1b4f833b74b3a146f0da205d] HTTP GET / → 404  94.5ms
+2026-03-08 14:40:13.317 +05:30 [WRN] [33a027ab1b4f833b74b3a146f0da205d] ← GET /  404  114ms  CorrelationId=33a027ab1b4f833b74b3a146f0da205d
+2026-03-08 14:40:13.371 +05:30 [INF] [] Request finished HTTP/2 GET https://localhost:44399/ - 404 null null 535.2312ms
+2026-03-08 15:06:10.849 +05:30 [DBG] [] RequestId: -, PreviousRequestId: -
+Unable to extract configuration for key: X-Forwarded-By and value: Courier.ApiGateway your configuration file is incorrect
+2026-03-08 15:06:10.925 +05:30 [DBG] [] RequestId: -, PreviousRequestId: -
+Unable to extract configuration for key: X-Gateway-Version and value: 1.0 your configuration file is incorrect
+2026-03-08 15:06:10.966 +05:30 [DBG] [] RequestId: -, PreviousRequestId: -
+Unable to extract configuration for key: X-Forwarded-By and value: Courier.ApiGateway your configuration file is incorrect
+2026-03-08 15:06:10.968 +05:30 [DBG] [] RequestId: -, PreviousRequestId: -
+Unable to extract configuration for key: X-Forwarded-By and value: Courier.ApiGateway your configuration file is incorrect
+2026-03-08 15:06:10.969 +05:30 [DBG] [] RequestId: -, PreviousRequestId: -
+Unable to extract configuration for key: X-Forwarded-By and value: Courier.ApiGateway your configuration file is incorrect
+2026-03-08 15:06:10.971 +05:30 [DBG] [] RequestId: -, PreviousRequestId: -
+Unable to extract configuration for key: X-Forwarded-By and value: Courier.ApiGateway your configuration file is incorrect
+2026-03-08 15:06:10.971 +05:30 [DBG] [] RequestId: -, PreviousRequestId: -
+Unable to extract configuration for key: X-Forwarded-By and value: Courier.ApiGateway your configuration file is incorrect
+2026-03-08 15:06:10.972 +05:30 [DBG] [] RequestId: -, PreviousRequestId: -
+Unable to extract configuration for key: X-Forwarded-By and value: Courier.ApiGateway your configuration file is incorrect
+2026-03-08 15:06:10.973 +05:30 [DBG] [] RequestId: -, PreviousRequestId: -
+Unable to extract configuration for key: X-Forwarded-By and value: Courier.ApiGateway your configuration file is incorrect
+2026-03-08 15:06:10.975 +05:30 [DBG] [] RequestId: -, PreviousRequestId: -
+Unable to extract configuration for key: X-Forwarded-By and value: Courier.ApiGateway your configuration file is incorrect
+2026-03-08 15:06:10.975 +05:30 [DBG] [] RequestId: -, PreviousRequestId: -
+Unable to extract configuration for key: X-Forwarded-By and value: Courier.ApiGateway your configuration file is incorrect
+2026-03-08 15:06:10.976 +05:30 [DBG] [] RequestId: -, PreviousRequestId: -
+Unable to extract configuration for key: X-Forwarded-By and value: Courier.ApiGateway your configuration file is incorrect
+2026-03-08 15:06:10.977 +05:30 [DBG] [] RequestId: -, PreviousRequestId: -
+Unable to extract configuration for key: X-Forwarded-By and value: Courier.ApiGateway your configuration file is incorrect
+2026-03-08 15:06:10.978 +05:30 [DBG] [] RequestId: -, PreviousRequestId: -
+Unable to extract configuration for key: X-Forwarded-By and value: Courier.ApiGateway your configuration file is incorrect
+2026-03-08 15:06:10.978 +05:30 [DBG] [] RequestId: -, PreviousRequestId: -
+Unable to extract configuration for key: X-Forwarded-By and value: Courier.ApiGateway your configuration file is incorrect
+2026-03-08 15:06:10.979 +05:30 [DBG] [] RequestId: -, PreviousRequestId: -
+Unable to extract configuration for key: X-Forwarded-By and value: Courier.ApiGateway your configuration file is incorrect
+2026-03-08 15:06:10.980 +05:30 [DBG] [] RequestId: -, PreviousRequestId: -
+Unable to extract configuration for key: X-Forwarded-By and value: Courier.ApiGateway your configuration file is incorrect
+2026-03-08 15:06:10.981 +05:30 [DBG] [] RequestId: -, PreviousRequestId: -
+Unable to extract configuration for key: X-Forwarded-By and value: Courier.ApiGateway your configuration file is incorrect
+2026-03-08 15:06:10.982 +05:30 [DBG] [] RequestId: -, PreviousRequestId: -
+Unable to extract configuration for key: X-Forwarded-By and value: Courier.ApiGateway your configuration file is incorrect
+2026-03-08 15:06:10.983 +05:30 [DBG] [] RequestId: -, PreviousRequestId: -
+Unable to extract configuration for key: X-Forwarded-By and value: Courier.ApiGateway your configuration file is incorrect
+2026-03-08 15:06:10.984 +05:30 [DBG] [] RequestId: -, PreviousRequestId: -
+Unable to extract configuration for key: X-Forwarded-By and value: Courier.ApiGateway your configuration file is incorrect
+2026-03-08 15:06:10.985 +05:30 [DBG] [] RequestId: -, PreviousRequestId: -
+Unable to extract configuration for key: X-Forwarded-By and value: Courier.ApiGateway your configuration file is incorrect
+2026-03-08 15:06:10.986 +05:30 [DBG] [] RequestId: -, PreviousRequestId: -
+Unable to extract configuration for key: X-Forwarded-By and value: Courier.ApiGateway your configuration file is incorrect
+2026-03-08 15:06:10.987 +05:30 [DBG] [] RequestId: -, PreviousRequestId: -
+Unable to extract configuration for key: X-Forwarded-By and value: Courier.ApiGateway your configuration file is incorrect
+2026-03-08 15:06:10.988 +05:30 [DBG] [] RequestId: -, PreviousRequestId: -
+Unable to extract configuration for key: X-Forwarded-By and value: Courier.ApiGateway your configuration file is incorrect
+2026-03-08 15:06:10.989 +05:30 [DBG] [] RequestId: -, PreviousRequestId: -
+Unable to extract configuration for key: X-Forwarded-By and value: Courier.ApiGateway your configuration file is incorrect
+2026-03-08 15:06:10.990 +05:30 [DBG] [] RequestId: -, PreviousRequestId: -
+Unable to extract configuration for key: X-Forwarded-By and value: Courier.ApiGateway your configuration file is incorrect
+2026-03-08 15:06:11.792 +05:30 [INF] [] Request starting HTTP/2 GET https://localhost:44399/ - null null
+2026-03-08 15:06:12.193 +05:30 [INF] [92eeccb44f5f1d05625725865a3a45d0] → GET /  CorrelationId=92eeccb44f5f1d05625725865a3a45d0  Client=::1
+2026-03-08 15:06:12.255 +05:30 [DBG] [92eeccb44f5f1d05625725865a3a45d0] RequestId: 92eeccb44f5f1d05625725865a3a45d0, PreviousRequestId: -
+Ocelot pipeline started
+2026-03-08 15:06:12.285 +05:30 [DBG] [92eeccb44f5f1d05625725865a3a45d0] RequestId: 92eeccb44f5f1d05625725865a3a45d0, PreviousRequestId: -
+Upstream URL path: /
+2026-03-08 15:06:12.334 +05:30 [WRN] [92eeccb44f5f1d05625725865a3a45d0] RequestId: 92eeccb44f5f1d05625725865a3a45d0, PreviousRequestId: -
+DownstreamRouteFinderMiddleware setting pipeline errors because DownstreamRouteFinder returned the following ->
+UnableToFindDownstreamRouteError: Failed to match route configuration for upstream: GET /
+2026-03-08 15:06:12.340 +05:30 [WRN] [92eeccb44f5f1d05625725865a3a45d0] RequestId: 92eeccb44f5f1d05625725865a3a45d0, PreviousRequestId: -
+ResponderMiddleware found 1 error ->
+UnableToFindDownstreamRouteError: Failed to match route configuration for upstream: GET /
+Setting error response for request: GET /
+2026-03-08 15:06:12.346 +05:30 [DBG] [92eeccb44f5f1d05625725865a3a45d0] RequestId: 92eeccb44f5f1d05625725865a3a45d0, PreviousRequestId: -
+Ocelot pipeline finished
+2026-03-08 15:06:12.357 +05:30 [INF] [92eeccb44f5f1d05625725865a3a45d0] HTTP GET / → 404  150.7ms
+2026-03-08 15:06:12.360 +05:30 [WRN] [92eeccb44f5f1d05625725865a3a45d0] ← GET /  404  182ms  CorrelationId=92eeccb44f5f1d05625725865a3a45d0
+2026-03-08 15:06:12.477 +05:30 [INF] [] Request finished HTTP/2 GET https://localhost:44399/ - 404 null null 688.8955ms
+2026-03-08 15:45:22.805 +05:30 [DBG] [] RequestId: -, PreviousRequestId: -
+Unable to extract configuration for key: X-Forwarded-By and value: Courier.ApiGateway your configuration file is incorrect
+2026-03-08 15:45:22.918 +05:30 [DBG] [] RequestId: -, PreviousRequestId: -
+Unable to extract configuration for key: X-Gateway-Version and value: 1.0 your configuration file is incorrect
+2026-03-08 15:45:22.961 +05:30 [DBG] [] RequestId: -, PreviousRequestId: -
+Unable to extract configuration for key: X-Forwarded-By and value: Courier.ApiGateway your configuration file is incorrect
+2026-03-08 15:45:22.963 +05:30 [DBG] [] RequestId: -, PreviousRequestId: -
+Unable to extract configuration for key: X-Forwarded-By and value: Courier.ApiGateway your configuration file is incorrect
+2026-03-08 15:45:22.964 +05:30 [DBG] [] RequestId: -, PreviousRequestId: -
+Unable to extract configuration for key: X-Forwarded-By and value: Courier.ApiGateway your configuration file is incorrect
+2026-03-08 15:45:22.966 +05:30 [DBG] [] RequestId: -, PreviousRequestId: -
+Unable to extract configuration for key: X-Forwarded-By and value: Courier.ApiGateway your configuration file is incorrect
+2026-03-08 15:45:22.966 +05:30 [DBG] [] RequestId: -, PreviousRequestId: -
+Unable to extract configuration for key: X-Forwarded-By and value: Courier.ApiGateway your configuration file is incorrect
+2026-03-08 15:45:22.966 +05:30 [DBG] [] RequestId: -, PreviousRequestId: -
+Unable to extract configuration for key: X-Forwarded-By and value: Courier.ApiGateway your configuration file is incorrect
+2026-03-08 15:45:22.967 +05:30 [DBG] [] RequestId: -, PreviousRequestId: -
+Unable to extract configuration for key: X-Forwarded-By and value: Courier.ApiGateway your configuration file is incorrect
+2026-03-08 15:45:22.968 +05:30 [DBG] [] RequestId: -, PreviousRequestId: -
+Unable to extract configuration for key: X-Forwarded-By and value: Courier.ApiGateway your configuration file is incorrect
+2026-03-08 15:45:22.969 +05:30 [DBG] [] RequestId: -, PreviousRequestId: -
+Unable to extract configuration for key: X-Forwarded-By and value: Courier.ApiGateway your configuration file is incorrect
+2026-03-08 15:45:22.970 +05:30 [DBG] [] RequestId: -, PreviousRequestId: -
+Unable to extract configuration for key: X-Forwarded-By and value: Courier.ApiGateway your configuration file is incorrect
+2026-03-08 15:45:22.970 +05:30 [DBG] [] RequestId: -, PreviousRequestId: -
+Unable to extract configuration for key: X-Forwarded-By and value: Courier.ApiGateway your configuration file is incorrect
+2026-03-08 15:45:22.971 +05:30 [DBG] [] RequestId: -, PreviousRequestId: -
+Unable to extract configuration for key: X-Forwarded-By and value: Courier.ApiGateway your configuration file is incorrect
+2026-03-08 15:45:22.972 +05:30 [DBG] [] RequestId: -, PreviousRequestId: -
+Unable to extract configuration for key: X-Forwarded-By and value: Courier.ApiGateway your configuration file is incorrect
+2026-03-08 15:45:22.973 +05:30 [DBG] [] RequestId: -, PreviousRequestId: -
+Unable to extract configuration for key: X-Forwarded-By and value: Courier.ApiGateway your configuration file is incorrect
+2026-03-08 15:45:22.974 +05:30 [DBG] [] RequestId: -, PreviousRequestId: -
+Unable to extract configuration for key: X-Forwarded-By and value: Courier.ApiGateway your configuration file is incorrect
+2026-03-08 15:45:22.976 +05:30 [DBG] [] RequestId: -, PreviousRequestId: -
+Unable to extract configuration for key: X-Forwarded-By and value: Courier.ApiGateway your configuration file is incorrect
+2026-03-08 15:45:22.978 +05:30 [DBG] [] RequestId: -, PreviousRequestId: -
+Unable to extract configuration for key: X-Forwarded-By and value: Courier.ApiGateway your configuration file is incorrect
+2026-03-08 15:45:22.978 +05:30 [DBG] [] RequestId: -, PreviousRequestId: -
+Unable to extract configuration for key: X-Forwarded-By and value: Courier.ApiGateway your configuration file is incorrect
+2026-03-08 15:45:22.979 +05:30 [DBG] [] RequestId: -, PreviousRequestId: -
+Unable to extract configuration for key: X-Forwarded-By and value: Courier.ApiGateway your configuration file is incorrect
+2026-03-08 15:45:22.979 +05:30 [DBG] [] RequestId: -, PreviousRequestId: -
+Unable to extract configuration for key: X-Forwarded-By and value: Courier.ApiGateway your configuration file is incorrect
+2026-03-08 15:45:22.981 +05:30 [DBG] [] RequestId: -, PreviousRequestId: -
+Unable to extract configuration for key: X-Forwarded-By and value: Courier.ApiGateway your configuration file is incorrect
+2026-03-08 15:45:22.981 +05:30 [DBG] [] RequestId: -, PreviousRequestId: -
+Unable to extract configuration for key: X-Forwarded-By and value: Courier.ApiGateway your configuration file is incorrect
+2026-03-08 15:45:22.982 +05:30 [DBG] [] RequestId: -, PreviousRequestId: -
+Unable to extract configuration for key: X-Forwarded-By and value: Courier.ApiGateway your configuration file is incorrect
+2026-03-08 15:45:22.983 +05:30 [DBG] [] RequestId: -, PreviousRequestId: -
+Unable to extract configuration for key: X-Forwarded-By and value: Courier.ApiGateway your configuration file is incorrect
+2026-03-08 15:45:22.984 +05:30 [DBG] [] RequestId: -, PreviousRequestId: -
+Unable to extract configuration for key: X-Forwarded-By and value: Courier.ApiGateway your configuration file is incorrect
+2026-03-08 15:45:24.002 +05:30 [INF] [] Request starting HTTP/2 GET https://localhost:44399/ - null null
+2026-03-08 15:45:24.541 +05:30 [DBG] [2c2812e44716c6c49566872e2a247b46] RequestId: 2c2812e44716c6c49566872e2a247b46, PreviousRequestId: -
+Ocelot pipeline started
+2026-03-08 15:45:24.564 +05:30 [DBG] [2c2812e44716c6c49566872e2a247b46] RequestId: 2c2812e44716c6c49566872e2a247b46, PreviousRequestId: -
+Upstream URL path: /
+2026-03-08 15:45:24.592 +05:30 [WRN] [2c2812e44716c6c49566872e2a247b46] RequestId: 2c2812e44716c6c49566872e2a247b46, PreviousRequestId: -
+DownstreamRouteFinderMiddleware setting pipeline errors because DownstreamRouteFinder returned the following ->
+UnableToFindDownstreamRouteError: Failed to match route configuration for upstream: GET /
+2026-03-08 15:45:24.594 +05:30 [WRN] [2c2812e44716c6c49566872e2a247b46] RequestId: 2c2812e44716c6c49566872e2a247b46, PreviousRequestId: -
+ResponderMiddleware found 1 error ->
+UnableToFindDownstreamRouteError: Failed to match route configuration for upstream: GET /
+Setting error response for request: GET /
+2026-03-08 15:45:24.599 +05:30 [DBG] [2c2812e44716c6c49566872e2a247b46] RequestId: 2c2812e44716c6c49566872e2a247b46, PreviousRequestId: -
+Ocelot pipeline finished
+2026-03-08 15:45:24.614 +05:30 [INF] [2c2812e44716c6c49566872e2a247b46] HTTP GET / → 404  117.9ms
+2026-03-08 15:45:24.624 +05:30 [WRN] [2c2812e44716c6c49566872e2a247b46] ← GET /  404  137ms  CorrelationId=2c2812e44716c6c49566872e2a247b46
+2026-03-08 15:45:24.705 +05:30 [INF] [] Request finished HTTP/2 GET https://localhost:44399/ - 404 null null 706.6358ms
+2026-03-08 15:46:25.446 +05:30 [INF] [] Request starting HTTP/2 GET https://localhost:44399/swagger - null null
+2026-03-08 15:46:25.538 +05:30 [INF] [3b4dfe65779604c7eb6a4abbdaddb556] HTTP GET /swagger → 301  50.2ms
+2026-03-08 15:46:25.539 +05:30 [INF] [3b4dfe65779604c7eb6a4abbdaddb556] ← GET /swagger  301  51ms  CorrelationId=3b4dfe65779604c7eb6a4abbdaddb556
+2026-03-08 15:46:25.544 +05:30 [INF] [] Request finished HTTP/2 GET https://localhost:44399/swagger - 301 null null 95.7036ms
+2026-03-08 15:46:25.570 +05:30 [INF] [] Request starting HTTP/2 GET https://localhost:44399/swagger/index.html - null null
+2026-03-08 15:46:25.719 +05:30 [INF] [5ddcfb63f7d7bc535cf31cf70129d089] HTTP GET /swagger/index.html → 200  142.9ms
+2026-03-08 15:46:25.719 +05:30 [INF] [5ddcfb63f7d7bc535cf31cf70129d089] ← GET /swagger/index.html  200  143ms  CorrelationId=5ddcfb63f7d7bc535cf31cf70129d089
+2026-03-08 15:46:25.722 +05:30 [INF] [] Request finished HTTP/2 GET https://localhost:44399/swagger/index.html - 200 null text/html;charset=utf-8 151.5312ms
+2026-03-08 15:46:25.754 +05:30 [INF] [] Request starting HTTP/2 GET https://localhost:44399/swagger/swagger-ui.css - null null
+2026-03-08 15:46:25.761 +05:30 [INF] [] Request starting HTTP/2 GET https://localhost:44399/swagger/index.css - null null
+2026-03-08 15:46:25.799 +05:30 [INF] [] Request starting HTTP/2 GET https://localhost:44399/swagger/swagger-ui-standalone-preset.js - null null
+2026-03-08 15:46:25.799 +05:30 [INF] [] Request starting HTTP/2 GET https://localhost:44399/swagger/swagger-ui-bundle.js - null null
+2026-03-08 15:46:25.800 +05:30 [INF] [] Request starting HTTP/2 GET https://localhost:44399/swagger/index.js - null null
+2026-03-08 15:46:25.840 +05:30 [INF] [] Request starting HTTP/2 GET https://localhost:44399/_framework/aspnetcore-browser-refresh.js - null null
+2026-03-08 15:46:25.847 +05:30 [INF] [400bbce9484531dc5e636ca2c0becc98] HTTP GET /swagger/index.js → 200  8.4ms
+2026-03-08 15:46:25.848 +05:30 [INF] [400bbce9484531dc5e636ca2c0becc98] ← GET /swagger/index.js  200  8ms  CorrelationId=400bbce9484531dc5e636ca2c0becc98
+2026-03-08 15:46:25.848 +05:30 [INF] [] Request starting HTTP/2 GET https://localhost:44399/_vs/browserLink - null null
+2026-03-08 15:46:25.890 +05:30 [INF] [] Request finished HTTP/2 GET https://localhost:44399/swagger/index.js - 200 null application/javascript;charset=utf-8 90.2847ms
+2026-03-08 15:46:25.909 +05:30 [INF] [] Request finished HTTP/2 GET https://localhost:44399/_framework/aspnetcore-browser-refresh.js - 200 16505 application/javascript; charset=utf-8 67.9965ms
+2026-03-08 15:46:25.931 +05:30 [INF] [bdd277a1ee1299aa4f11170218aa50d4] HTTP GET /swagger/index.css → 200  169.0ms
+2026-03-08 15:46:25.931 +05:30 [INF] [c524aed23d051600c73c059c707fa08b] HTTP GET /swagger/swagger-ui.css → 200  174.6ms
+2026-03-08 15:46:25.932 +05:30 [INF] [bdd277a1ee1299aa4f11170218aa50d4] ← GET /swagger/index.css  200  169ms  CorrelationId=bdd277a1ee1299aa4f11170218aa50d4
+2026-03-08 15:46:25.932 +05:30 [INF] [c524aed23d051600c73c059c707fa08b] ← GET /swagger/swagger-ui.css  200  174ms  CorrelationId=c524aed23d051600c73c059c707fa08b
+2026-03-08 15:46:25.932 +05:30 [INF] [] Request finished HTTP/2 GET https://localhost:44399/swagger/swagger-ui.css - 200 23649 text/css 177.7205ms
+2026-03-08 15:46:25.932 +05:30 [INF] [] Request finished HTTP/2 GET https://localhost:44399/swagger/index.css - 200 152 text/css 171.186ms
+2026-03-08 15:46:25.932 +05:30 [INF] [1ebf4b1c3043cb899f353dbe21832cde] HTTP GET /swagger/swagger-ui-standalone-preset.js → 200  132.4ms
+2026-03-08 15:46:25.933 +05:30 [INF] [1ebf4b1c3043cb899f353dbe21832cde] ← GET /swagger/swagger-ui-standalone-preset.js  200  132ms  CorrelationId=1ebf4b1c3043cb899f353dbe21832cde
+2026-03-08 15:46:25.933 +05:30 [INF] [] Request finished HTTP/2 GET https://localhost:44399/swagger/swagger-ui-standalone-preset.js - 200 77354 text/javascript 170.5166ms
+2026-03-08 15:46:25.934 +05:30 [INF] [547d6b62bbfe2126c48d81c99ce18046] HTTP GET /swagger/swagger-ui-bundle.js → 200  133.6ms
+2026-03-08 15:46:25.934 +05:30 [INF] [547d6b62bbfe2126c48d81c99ce18046] ← GET /swagger/swagger-ui-bundle.js  200  133ms  CorrelationId=547d6b62bbfe2126c48d81c99ce18046
+2026-03-08 15:46:25.962 +05:30 [INF] [] Request finished HTTP/2 GET https://localhost:44399/swagger/swagger-ui-bundle.js - 200 424834 text/javascript 197.6292ms
+2026-03-08 15:46:25.977 +05:30 [INF] [] Request finished HTTP/2 GET https://localhost:44399/_vs/browserLink - 200 null text/javascript; charset=UTF-8 128.8446ms
+2026-03-08 15:46:26.533 +05:30 [INF] [] Request starting HTTP/2 GET https://localhost:44399/swagger/docs/v1/packages - null null
+2026-03-08 15:46:26.641 +05:30 [INF] [] Request starting HTTP/2 GET https://localhost:44399/swagger/favicon-32x32.png - null null
+2026-03-08 15:46:26.654 +05:30 [INF] [7203233cf30706eb44ecc7da461dd1c5] HTTP GET /swagger/favicon-32x32.png → 200  11.5ms
+2026-03-08 15:46:26.655 +05:30 [INF] [7203233cf30706eb44ecc7da461dd1c5] ← GET /swagger/favicon-32x32.png  200  11ms  CorrelationId=7203233cf30706eb44ecc7da461dd1c5
+2026-03-08 15:46:26.656 +05:30 [INF] [] Request finished HTTP/2 GET https://localhost:44399/swagger/favicon-32x32.png - 200 628 image/png 14.7174ms
+2026-03-08 15:46:26.724 +05:30 [INF] [828b397ec34897f7c6edc122ca98ce06] Start processing HTTP request GET https://localhost:44398/swagger/v1/swagger.json
+2026-03-08 15:46:26.734 +05:30 [INF] [828b397ec34897f7c6edc122ca98ce06] Sending HTTP request GET https://localhost:44398/swagger/v1/swagger.json
+2026-03-08 15:46:27.038 +05:30 [INF] [828b397ec34897f7c6edc122ca98ce06] Received HTTP response headers after 299.2886ms - 200
+2026-03-08 15:46:27.039 +05:30 [INF] [828b397ec34897f7c6edc122ca98ce06] End processing HTTP request after 323.7227ms - 200
+2026-03-08 15:46:27.049 +05:30 [INF] [828b397ec34897f7c6edc122ca98ce06] HTTP GET /swagger/docs/v1/packages → 200  515.0ms
+2026-03-08 15:46:27.050 +05:30 [INF] [828b397ec34897f7c6edc122ca98ce06] ← GET /swagger/docs/v1/packages  200  515ms  CorrelationId=828b397ec34897f7c6edc122ca98ce06
+2026-03-08 15:46:27.054 +05:30 [INF] [] Request finished HTTP/2 GET https://localhost:44399/swagger/docs/v1/packages - 200 null null 520.8227ms
+2026-03-08 15:46:49.845 +05:30 [INF] [] Request starting HTTP/2 GET https://localhost:44399/swagger/docs/v1/vehicles - null null
+2026-03-08 15:46:49.853 +05:30 [INF] [a78952dab7ccbcc35745591b75b77d19] Start processing HTTP request GET https://localhost:44356/swagger/v1/swagger.json
+2026-03-08 15:46:49.863 +05:30 [INF] [a78952dab7ccbcc35745591b75b77d19] Sending HTTP request GET https://localhost:44356/swagger/v1/swagger.json
+2026-03-08 15:46:49.888 +05:30 [INF] [a78952dab7ccbcc35745591b75b77d19] Received HTTP response headers after 25.4304ms - 500
+2026-03-08 15:46:49.889 +05:30 [INF] [a78952dab7ccbcc35745591b75b77d19] End processing HTTP request after 36.687ms - 500
+2026-03-08 15:46:49.903 +05:30 [ERR] [a78952dab7ccbcc35745591b75b77d19] HTTP GET /swagger/docs/v1/vehicles → 500  54.6ms
+System.Net.Http.HttpRequestException: Response status code does not indicate success: 500 (Internal Server Error).
+   at System.Net.Http.HttpResponseMessage.EnsureSuccessStatusCode()
+   at System.Net.Http.HttpClient.GetStringAsyncCore(HttpRequestMessage request, CancellationToken cancellationToken)
+   at MMLib.SwaggerForOcelot.Repositories.DownstreamSwaggerDocsRepository.GetSwaggerJsonAsync(RouteOptions route, SwaggerEndPointOptions endPoint, String docsVersion)
+   at MMLib.SwaggerForOcelot.Middleware.SwaggerForOcelotMiddleware.Invoke(HttpContext context, ISwaggerEndPointProvider swaggerEndPointRepository, IDownstreamSwaggerDocsRepository downstreamSwaggerDocs)
+   at Microsoft.AspNetCore.Builder.Extensions.MapMiddleware.InvokeCore(HttpContext context, PathString matchedPath, PathString remainingPath)
+   at Swashbuckle.AspNetCore.Swagger.SwaggerMiddleware.Invoke(HttpContext httpContext, ISwaggerProvider swaggerProvider)
+   at Serilog.AspNetCore.RequestLoggingMiddleware.Invoke(HttpContext httpContext)
+2026-03-08 15:46:50.242 +05:30 [INF] [a78952dab7ccbcc35745591b75b77d19] ← GET /swagger/docs/v1/vehicles  200  393ms  CorrelationId=a78952dab7ccbcc35745591b75b77d19
+2026-03-08 15:46:50.351 +05:30 [ERR] [a78952dab7ccbcc35745591b75b77d19] Unhandled gateway exception  CorrelationId=a78952dab7ccbcc35745591b75b77d19  GET /swagger/docs/v1/vehicles
+System.Net.Http.HttpRequestException: Response status code does not indicate success: 500 (Internal Server Error).
+   at System.Net.Http.HttpResponseMessage.EnsureSuccessStatusCode()
+   at System.Net.Http.HttpClient.GetStringAsyncCore(HttpRequestMessage request, CancellationToken cancellationToken)
+   at MMLib.SwaggerForOcelot.Repositories.DownstreamSwaggerDocsRepository.GetSwaggerJsonAsync(RouteOptions route, SwaggerEndPointOptions endPoint, String docsVersion)
+   at MMLib.SwaggerForOcelot.Middleware.SwaggerForOcelotMiddleware.Invoke(HttpContext context, ISwaggerEndPointProvider swaggerEndPointRepository, IDownstreamSwaggerDocsRepository downstreamSwaggerDocs)
+   at Microsoft.AspNetCore.Builder.Extensions.MapMiddleware.InvokeCore(HttpContext context, PathString matchedPath, PathString remainingPath)
+   at Swashbuckle.AspNetCore.Swagger.SwaggerMiddleware.Invoke(HttpContext httpContext, ISwaggerProvider swaggerProvider)
+   at Serilog.AspNetCore.RequestLoggingMiddleware.Invoke(HttpContext httpContext)
+   at ApiGateway.Middleware.RequestLoggingMiddleware.InvokeAsync(HttpContext ctx) in C:\Users\laxit-pc\source\repos\CourierDeliverySystem\gateway\ApiGateway\Middleware\RequestLoggingMiddleware.cs:line 34
+   at ApiGateway.Middleware.GlobalExceptionMiddleware.InvokeAsync(HttpContext ctx) in C:\Users\laxit-pc\source\repos\CourierDeliverySystem\gateway\ApiGateway\Middleware\GlobalExceptionMiddleware.cs:line 20
+2026-03-08 15:46:50.367 +05:30 [INF] [] Request finished HTTP/2 GET https://localhost:44399/swagger/docs/v1/vehicles - 502 null application/json 522.188ms
+2026-03-08 15:47:54.550 +05:30 [DBG] [] RequestId: -, PreviousRequestId: -
+Unable to extract configuration for key: X-Forwarded-By and value: Courier.ApiGateway your configuration file is incorrect
+2026-03-08 15:47:54.653 +05:30 [DBG] [] RequestId: -, PreviousRequestId: -
+Unable to extract configuration for key: X-Gateway-Version and value: 1.0 your configuration file is incorrect
+2026-03-08 15:47:54.690 +05:30 [DBG] [] RequestId: -, PreviousRequestId: -
+Unable to extract configuration for key: X-Forwarded-By and value: Courier.ApiGateway your configuration file is incorrect
+2026-03-08 15:47:54.693 +05:30 [DBG] [] RequestId: -, PreviousRequestId: -
+Unable to extract configuration for key: X-Forwarded-By and value: Courier.ApiGateway your configuration file is incorrect
+2026-03-08 15:47:54.693 +05:30 [DBG] [] RequestId: -, PreviousRequestId: -
+Unable to extract configuration for key: X-Forwarded-By and value: Courier.ApiGateway your configuration file is incorrect
+2026-03-08 15:47:54.695 +05:30 [DBG] [] RequestId: -, PreviousRequestId: -
+Unable to extract configuration for key: X-Forwarded-By and value: Courier.ApiGateway your configuration file is incorrect
+2026-03-08 15:47:54.696 +05:30 [DBG] [] RequestId: -, PreviousRequestId: -
+Unable to extract configuration for key: X-Forwarded-By and value: Courier.ApiGateway your configuration file is incorrect
+2026-03-08 15:47:54.696 +05:30 [DBG] [] RequestId: -, PreviousRequestId: -
+Unable to extract configuration for key: X-Forwarded-By and value: Courier.ApiGateway your configuration file is incorrect
+2026-03-08 15:47:54.697 +05:30 [DBG] [] RequestId: -, PreviousRequestId: -
+Unable to extract configuration for key: X-Forwarded-By and value: Courier.ApiGateway your configuration file is incorrect
+2026-03-08 15:47:54.698 +05:30 [DBG] [] RequestId: -, PreviousRequestId: -
+Unable to extract configuration for key: X-Forwarded-By and value: Courier.ApiGateway your configuration file is incorrect
+2026-03-08 15:47:54.699 +05:30 [DBG] [] RequestId: -, PreviousRequestId: -
+Unable to extract configuration for key: X-Forwarded-By and value: Courier.ApiGateway your configuration file is incorrect
+2026-03-08 15:47:54.699 +05:30 [DBG] [] RequestId: -, PreviousRequestId: -
+Unable to extract configuration for key: X-Forwarded-By and value: Courier.ApiGateway your configuration file is incorrect
+2026-03-08 15:47:54.700 +05:30 [DBG] [] RequestId: -, PreviousRequestId: -
+Unable to extract configuration for key: X-Forwarded-By and value: Courier.ApiGateway your configuration file is incorrect
+2026-03-08 15:47:54.701 +05:30 [DBG] [] RequestId: -, PreviousRequestId: -
+Unable to extract configuration for key: X-Forwarded-By and value: Courier.ApiGateway your configuration file is incorrect
+2026-03-08 15:47:54.702 +05:30 [DBG] [] RequestId: -, PreviousRequestId: -
+Unable to extract configuration for key: X-Forwarded-By and value: Courier.ApiGateway your configuration file is incorrect
+2026-03-08 15:47:54.703 +05:30 [DBG] [] RequestId: -, PreviousRequestId: -
+Unable to extract configuration for key: X-Forwarded-By and value: Courier.ApiGateway your configuration file is incorrect
+2026-03-08 15:47:54.704 +05:30 [DBG] [] RequestId: -, PreviousRequestId: -
+Unable to extract configuration for key: X-Forwarded-By and value: Courier.ApiGateway your configuration file is incorrect
+2026-03-08 15:47:54.705 +05:30 [DBG] [] RequestId: -, PreviousRequestId: -
+Unable to extract configuration for key: X-Forwarded-By and value: Courier.ApiGateway your configuration file is incorrect
+2026-03-08 15:47:54.706 +05:30 [DBG] [] RequestId: -, PreviousRequestId: -
+Unable to extract configuration for key: X-Forwarded-By and value: Courier.ApiGateway your configuration file is incorrect
+2026-03-08 15:47:54.707 +05:30 [DBG] [] RequestId: -, PreviousRequestId: -
+Unable to extract configuration for key: X-Forwarded-By and value: Courier.ApiGateway your configuration file is incorrect
+2026-03-08 15:47:54.707 +05:30 [DBG] [] RequestId: -, PreviousRequestId: -
+Unable to extract configuration for key: X-Forwarded-By and value: Courier.ApiGateway your configuration file is incorrect
+2026-03-08 15:47:54.708 +05:30 [DBG] [] RequestId: -, PreviousRequestId: -
+Unable to extract configuration for key: X-Forwarded-By and value: Courier.ApiGateway your configuration file is incorrect
+2026-03-08 15:47:54.708 +05:30 [DBG] [] RequestId: -, PreviousRequestId: -
+Unable to extract configuration for key: X-Forwarded-By and value: Courier.ApiGateway your configuration file is incorrect
+2026-03-08 15:47:54.709 +05:30 [DBG] [] RequestId: -, PreviousRequestId: -
+Unable to extract configuration for key: X-Forwarded-By and value: Courier.ApiGateway your configuration file is incorrect
+2026-03-08 15:47:54.710 +05:30 [DBG] [] RequestId: -, PreviousRequestId: -
+Unable to extract configuration for key: X-Forwarded-By and value: Courier.ApiGateway your configuration file is incorrect
+2026-03-08 15:47:54.711 +05:30 [DBG] [] RequestId: -, PreviousRequestId: -
+Unable to extract configuration for key: X-Forwarded-By and value: Courier.ApiGateway your configuration file is incorrect
+2026-03-08 15:47:54.712 +05:30 [DBG] [] RequestId: -, PreviousRequestId: -
+Unable to extract configuration for key: X-Forwarded-By and value: Courier.ApiGateway your configuration file is incorrect
+2026-03-08 15:47:55.345 +05:30 [INF] [] Request starting HTTP/2 GET https://localhost:44399/ - null null
+2026-03-08 15:47:55.836 +05:30 [DBG] [d139870bbff3bf0e6e44f9cac4c05bf9] RequestId: d139870bbff3bf0e6e44f9cac4c05bf9, PreviousRequestId: -
+Ocelot pipeline started
+2026-03-08 15:47:55.855 +05:30 [DBG] [d139870bbff3bf0e6e44f9cac4c05bf9] RequestId: d139870bbff3bf0e6e44f9cac4c05bf9, PreviousRequestId: -
+Upstream URL path: /
+2026-03-08 15:47:55.878 +05:30 [WRN] [d139870bbff3bf0e6e44f9cac4c05bf9] RequestId: d139870bbff3bf0e6e44f9cac4c05bf9, PreviousRequestId: -
+DownstreamRouteFinderMiddleware setting pipeline errors because DownstreamRouteFinder returned the following ->
+UnableToFindDownstreamRouteError: Failed to match route configuration for upstream: GET /
+2026-03-08 15:47:55.881 +05:30 [WRN] [d139870bbff3bf0e6e44f9cac4c05bf9] RequestId: d139870bbff3bf0e6e44f9cac4c05bf9, PreviousRequestId: -
+ResponderMiddleware found 1 error ->
+UnableToFindDownstreamRouteError: Failed to match route configuration for upstream: GET /
+Setting error response for request: GET /
+2026-03-08 15:47:55.886 +05:30 [DBG] [d139870bbff3bf0e6e44f9cac4c05bf9] RequestId: d139870bbff3bf0e6e44f9cac4c05bf9, PreviousRequestId: -
+Ocelot pipeline finished
+2026-03-08 15:47:55.898 +05:30 [INF] [d139870bbff3bf0e6e44f9cac4c05bf9] HTTP GET / → 404  115.0ms
+2026-03-08 15:47:55.906 +05:30 [WRN] [d139870bbff3bf0e6e44f9cac4c05bf9] ← GET /  404  132ms  CorrelationId=d139870bbff3bf0e6e44f9cac4c05bf9
+2026-03-08 15:47:56.125 +05:30 [INF] [] Request finished HTTP/2 GET https://localhost:44399/ - 404 null null 782.4573ms
+2026-03-08 16:09:59.003 +05:30 [DBG] [] RequestId: -, PreviousRequestId: -
+Unable to extract configuration for key: X-Forwarded-By and value: Courier.ApiGateway your configuration file is incorrect
+2026-03-08 16:09:59.079 +05:30 [DBG] [] RequestId: -, PreviousRequestId: -
+Unable to extract configuration for key: X-Gateway-Version and value: 1.0 your configuration file is incorrect
+2026-03-08 16:09:59.112 +05:30 [DBG] [] RequestId: -, PreviousRequestId: -
+Unable to extract configuration for key: X-Forwarded-By and value: Courier.ApiGateway your configuration file is incorrect
+2026-03-08 16:09:59.115 +05:30 [DBG] [] RequestId: -, PreviousRequestId: -
+Unable to extract configuration for key: X-Forwarded-By and value: Courier.ApiGateway your configuration file is incorrect
+2026-03-08 16:09:59.116 +05:30 [DBG] [] RequestId: -, PreviousRequestId: -
+Unable to extract configuration for key: X-Forwarded-By and value: Courier.ApiGateway your configuration file is incorrect
+2026-03-08 16:09:59.117 +05:30 [DBG] [] RequestId: -, PreviousRequestId: -
+Unable to extract configuration for key: X-Forwarded-By and value: Courier.ApiGateway your configuration file is incorrect
+2026-03-08 16:09:59.118 +05:30 [DBG] [] RequestId: -, PreviousRequestId: -
+Unable to extract configuration for key: X-Forwarded-By and value: Courier.ApiGateway your configuration file is incorrect
+2026-03-08 16:09:59.119 +05:30 [DBG] [] RequestId: -, PreviousRequestId: -
+Unable to extract configuration for key: X-Forwarded-By and value: Courier.ApiGateway your configuration file is incorrect
+2026-03-08 16:09:59.120 +05:30 [DBG] [] RequestId: -, PreviousRequestId: -
+Unable to extract configuration for key: X-Forwarded-By and value: Courier.ApiGateway your configuration file is incorrect
+2026-03-08 16:09:59.122 +05:30 [DBG] [] RequestId: -, PreviousRequestId: -
+Unable to extract configuration for key: X-Forwarded-By and value: Courier.ApiGateway your configuration file is incorrect
+2026-03-08 16:09:59.122 +05:30 [DBG] [] RequestId: -, PreviousRequestId: -
+Unable to extract configuration for key: X-Forwarded-By and value: Courier.ApiGateway your configuration file is incorrect
+2026-03-08 16:09:59.123 +05:30 [DBG] [] RequestId: -, PreviousRequestId: -
+Unable to extract configuration for key: X-Forwarded-By and value: Courier.ApiGateway your configuration file is incorrect
+2026-03-08 16:09:59.125 +05:30 [DBG] [] RequestId: -, PreviousRequestId: -
+Unable to extract configuration for key: X-Forwarded-By and value: Courier.ApiGateway your configuration file is incorrect
+2026-03-08 16:09:59.126 +05:30 [DBG] [] RequestId: -, PreviousRequestId: -
+Unable to extract configuration for key: X-Forwarded-By and value: Courier.ApiGateway your configuration file is incorrect
+2026-03-08 16:09:59.126 +05:30 [DBG] [] RequestId: -, PreviousRequestId: -
+Unable to extract configuration for key: X-Forwarded-By and value: Courier.ApiGateway your configuration file is incorrect
+2026-03-08 16:09:59.127 +05:30 [DBG] [] RequestId: -, PreviousRequestId: -
+Unable to extract configuration for key: X-Forwarded-By and value: Courier.ApiGateway your configuration file is incorrect
+2026-03-08 16:09:59.128 +05:30 [DBG] [] RequestId: -, PreviousRequestId: -
+Unable to extract configuration for key: X-Forwarded-By and value: Courier.ApiGateway your configuration file is incorrect
+2026-03-08 16:09:59.129 +05:30 [DBG] [] RequestId: -, PreviousRequestId: -
+Unable to extract configuration for key: X-Forwarded-By and value: Courier.ApiGateway your configuration file is incorrect
+2026-03-08 16:09:59.131 +05:30 [DBG] [] RequestId: -, PreviousRequestId: -
+Unable to extract configuration for key: X-Forwarded-By and value: Courier.ApiGateway your configuration file is incorrect
+2026-03-08 16:09:59.132 +05:30 [DBG] [] RequestId: -, PreviousRequestId: -
+Unable to extract configuration for key: X-Forwarded-By and value: Courier.ApiGateway your configuration file is incorrect
+2026-03-08 16:09:59.133 +05:30 [DBG] [] RequestId: -, PreviousRequestId: -
+Unable to extract configuration for key: X-Forwarded-By and value: Courier.ApiGateway your configuration file is incorrect
+2026-03-08 16:09:59.134 +05:30 [DBG] [] RequestId: -, PreviousRequestId: -
+Unable to extract configuration for key: X-Forwarded-By and value: Courier.ApiGateway your configuration file is incorrect
+2026-03-08 16:09:59.135 +05:30 [DBG] [] RequestId: -, PreviousRequestId: -
+Unable to extract configuration for key: X-Forwarded-By and value: Courier.ApiGateway your configuration file is incorrect
+2026-03-08 16:09:59.136 +05:30 [DBG] [] RequestId: -, PreviousRequestId: -
+Unable to extract configuration for key: X-Forwarded-By and value: Courier.ApiGateway your configuration file is incorrect
+2026-03-08 16:09:59.138 +05:30 [DBG] [] RequestId: -, PreviousRequestId: -
+Unable to extract configuration for key: X-Forwarded-By and value: Courier.ApiGateway your configuration file is incorrect
+2026-03-08 16:09:59.139 +05:30 [DBG] [] RequestId: -, PreviousRequestId: -
+Unable to extract configuration for key: X-Forwarded-By and value: Courier.ApiGateway your configuration file is incorrect
+2026-03-08 16:09:59.140 +05:30 [DBG] [] RequestId: -, PreviousRequestId: -
+Unable to extract configuration for key: X-Forwarded-By and value: Courier.ApiGateway your configuration file is incorrect
+2026-03-08 16:09:59.849 +05:30 [INF] [] Request starting HTTP/2 GET https://localhost:44399/ - null null
+2026-03-08 16:10:00.388 +05:30 [DBG] [f84672aa7ad269ca81919d24ee39d94b] RequestId: f84672aa7ad269ca81919d24ee39d94b, PreviousRequestId: -
+Ocelot pipeline started
+2026-03-08 16:10:00.413 +05:30 [DBG] [f84672aa7ad269ca81919d24ee39d94b] RequestId: f84672aa7ad269ca81919d24ee39d94b, PreviousRequestId: -
+Upstream URL path: /
+2026-03-08 16:10:00.438 +05:30 [WRN] [f84672aa7ad269ca81919d24ee39d94b] RequestId: f84672aa7ad269ca81919d24ee39d94b, PreviousRequestId: -
+DownstreamRouteFinderMiddleware setting pipeline errors because DownstreamRouteFinder returned the following ->
+UnableToFindDownstreamRouteError: Failed to match route configuration for upstream: GET /
+2026-03-08 16:10:00.441 +05:30 [WRN] [f84672aa7ad269ca81919d24ee39d94b] RequestId: f84672aa7ad269ca81919d24ee39d94b, PreviousRequestId: -
+ResponderMiddleware found 1 error ->
+UnableToFindDownstreamRouteError: Failed to match route configuration for upstream: GET /
+Setting error response for request: GET /
+2026-03-08 16:10:00.466 +05:30 [DBG] [f84672aa7ad269ca81919d24ee39d94b] RequestId: f84672aa7ad269ca81919d24ee39d94b, PreviousRequestId: -
+Ocelot pipeline finished
+2026-03-08 16:10:00.501 +05:30 [INF] [f84672aa7ad269ca81919d24ee39d94b] HTTP GET / → 404  145.5ms
+2026-03-08 16:10:00.511 +05:30 [WRN] [f84672aa7ad269ca81919d24ee39d94b] ← GET /  404  184ms  CorrelationId=f84672aa7ad269ca81919d24ee39d94b
+2026-03-08 16:10:00.615 +05:30 [INF] [] Request finished HTTP/2 GET https://localhost:44399/ - 404 null null 771.526ms
+2026-03-08 16:10:06.565 +05:30 [INF] [] Request starting HTTP/2 GET https://localhost:44399/_vs/browserLink - null null
+2026-03-08 16:10:06.565 +05:30 [INF] [] Request starting HTTP/2 GET https://localhost:44399/_framework/aspnetcore-browser-refresh.js - null null
+2026-03-08 16:10:06.599 +05:30 [INF] [] Request finished HTTP/2 GET https://localhost:44399/_framework/aspnetcore-browser-refresh.js - 200 16505 application/javascript; charset=utf-8 33.4269ms
+2026-03-08 16:10:06.716 +05:30 [INF] [] Request finished HTTP/2 GET https://localhost:44399/_vs/browserLink - 200 null text/javascript; charset=UTF-8 151.2599ms
+2026-03-08 16:10:07.186 +05:30 [INF] [] Request starting HTTP/2 GET https://localhost:44399/swagger/docs/v1/packages - null null
+2026-03-08 16:10:07.323 +05:30 [INF] [32e74c3faf1606499541562131d3cbd4] Start processing HTTP request GET https://localhost:44398/swagger/v1/swagger.json
+2026-03-08 16:10:07.327 +05:30 [INF] [32e74c3faf1606499541562131d3cbd4] Sending HTTP request GET https://localhost:44398/swagger/v1/swagger.json
+2026-03-08 16:10:07.526 +05:30 [INF] [32e74c3faf1606499541562131d3cbd4] Received HTTP response headers after 195.3675ms - 200
+2026-03-08 16:10:07.527 +05:30 [INF] [32e74c3faf1606499541562131d3cbd4] End processing HTTP request after 208.827ms - 200
+2026-03-08 16:10:07.546 +05:30 [INF] [32e74c3faf1606499541562131d3cbd4] HTTP GET /swagger/docs/v1/packages → 200  354.4ms
+2026-03-08 16:10:07.547 +05:30 [INF] [32e74c3faf1606499541562131d3cbd4] ← GET /swagger/docs/v1/packages  200  355ms  CorrelationId=32e74c3faf1606499541562131d3cbd4
+2026-03-08 16:10:07.554 +05:30 [INF] [] Request finished HTTP/2 GET https://localhost:44399/swagger/docs/v1/packages - 200 null null 368.0936ms

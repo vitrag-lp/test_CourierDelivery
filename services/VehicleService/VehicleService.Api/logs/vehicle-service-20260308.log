@@ -1,0 +1,172 @@
+2026-03-08 07:18:30.171 +05:30 [WRN] Sensitive data logging is enabled. Log entries and exception messages may include sensitive application data; this mode should only be enabled during development.
+2026-03-08 07:21:22.611 +05:30 [WRN] Sensitive data logging is enabled. Log entries and exception messages may include sensitive application data; this mode should only be enabled during development.
+2026-03-08 07:22:35.629 +05:30 [WRN] Sensitive data logging is enabled. Log entries and exception messages may include sensitive application data; this mode should only be enabled during development.
+2026-03-08 07:24:26.959 +05:30 [WRN] Sensitive data logging is enabled. Log entries and exception messages may include sensitive application data; this mode should only be enabled during development.
+2026-03-08 07:26:03.970 +05:30 [WRN] Sensitive data logging is enabled. Log entries and exception messages may include sensitive application data; this mode should only be enabled during development.
+2026-03-08 07:27:14.986 +05:30 [WRN] Sensitive data logging is enabled. Log entries and exception messages may include sensitive application data; this mode should only be enabled during development.
+2026-03-08 07:30:22.182 +05:30 [WRN] Sensitive data logging is enabled. Log entries and exception messages may include sensitive application data; this mode should only be enabled during development.
+2026-03-08 07:31:21.125 +05:30 [WRN] Sensitive data logging is enabled. Log entries and exception messages may include sensitive application data; this mode should only be enabled during development.
+2026-03-08 07:33:29.936 +05:30 [WRN] Sensitive data logging is enabled. Log entries and exception messages may include sensitive application data; this mode should only be enabled during development.
+2026-03-08 07:34:20.956 +05:30 [WRN] Sensitive data logging is enabled. Log entries and exception messages may include sensitive application data; this mode should only be enabled during development.
+2026-03-08 07:34:41.463 +05:30 [WRN] Sensitive data logging is enabled. Log entries and exception messages may include sensitive application data; this mode should only be enabled during development.
+2026-03-08 07:35:51.291 +05:30 [WRN] Sensitive data logging is enabled. Log entries and exception messages may include sensitive application data; this mode should only be enabled during development.
+2026-03-08 07:36:23.846 +05:30 [WRN] Sensitive data logging is enabled. Log entries and exception messages may include sensitive application data; this mode should only be enabled during development.
+2026-03-08 07:37:15.685 +05:30 [WRN] Sensitive data logging is enabled. Log entries and exception messages may include sensitive application data; this mode should only be enabled during development.
+2026-03-08 07:37:46.345 +05:30 [WRN] Sensitive data logging is enabled. Log entries and exception messages may include sensitive application data; this mode should only be enabled during development.
+2026-03-08 07:39:08.752 +05:30 [WRN] Sensitive data logging is enabled. Log entries and exception messages may include sensitive application data; this mode should only be enabled during development.
+2026-03-08 07:39:26.146 +05:30 [WRN] Sensitive data logging is enabled. Log entries and exception messages may include sensitive application data; this mode should only be enabled during development.
+2026-03-08 07:39:41.942 +05:30 [WRN] Sensitive data logging is enabled. Log entries and exception messages may include sensitive application data; this mode should only be enabled during development.
+2026-03-08 07:39:54.478 +05:30 [INF] [START] GetVehiclesPagedQuery
+2026-03-08 07:39:55.696 +05:30 [ERR] [ERROR] GetVehiclesPagedQuery (1221ms)
+AutoMapper.AutoMapperMappingException: Error mapping types.
+
+Mapping types:
+List`1 -> IEnumerable`1
+System.Collections.Generic.List`1[[VehicleService.Domain.Entities.Vehicle, VehicleService.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]] -> System.Collections.Generic.IEnumerable`1[[VehicleService.Application.DTOs.VehicleSummaryDto, VehicleService.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]
+ ---> System.ArgumentException: VehicleService.Application.DTOs.VehicleSummaryDto needs to have a constructor with 0 args or only optional args. Validate your configuration for details. (Parameter 'type')
+   at lambda_method157(Closure, Object, IEnumerable`1, ResolutionContext)
+   --- End of inner exception stack trace ---
+   at lambda_method157(Closure, Object, IEnumerable`1, ResolutionContext)
+   at VehicleService.Application.Queries.GetVehiclesPagedQueryHandler.Handle(GetVehiclesPagedQuery q, CancellationToken ct) in C:\Users\laxit-pc\source\repos\CourierDeliverySystem\services\VehicleService\VehicleService.Application\Queries\GetVehiclesPagedQuery.cs:line 39
+   at VehicleService.Application.Behaviors.PerformanceBehavior`2.Handle(TRequest request, RequestHandlerDelegate`1 next, CancellationToken ct) in C:\Users\laxit-pc\source\repos\CourierDeliverySystem\services\VehicleService\VehicleService.Application\Behaviors\PerformanceBehavior.cs:line 19
+   at VehicleService.Application.Behaviors.ValidationBehavior`2.Handle(TRequest request, RequestHandlerDelegate`1 next, CancellationToken ct) in C:\Users\laxit-pc\source\repos\CourierDeliverySystem\services\VehicleService\VehicleService.Application\Behaviors\ValidationBehavior.cs:line 21
+   at VehicleService.Application.Behaviors.LoggingBehavior`2.Handle(TRequest request, RequestHandlerDelegate`1 next, CancellationToken ct) in C:\Users\laxit-pc\source\repos\CourierDeliverySystem\services\VehicleService\VehicleService.Application\Behaviors\LoggingBehavior.cs:line 22
+2026-03-08 07:43:29.191 +05:30 [WRN] Sensitive data logging is enabled. Log entries and exception messages may include sensitive application data; this mode should only be enabled during development.
+2026-03-08 07:43:36.372 +05:30 [INF] [START] GetVehiclesPagedQuery
+2026-03-08 07:43:43.920 +05:30 [ERR] [ERROR] GetVehiclesPagedQuery (7549ms)
+AutoMapper.AutoMapperMappingException: Error mapping types.
+
+Mapping types:
+List`1 -> IEnumerable`1
+System.Collections.Generic.List`1[[VehicleService.Domain.Entities.Vehicle, VehicleService.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]] -> System.Collections.Generic.IEnumerable`1[[VehicleService.Application.DTOs.VehicleSummaryDto, VehicleService.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]
+ ---> System.ArgumentException: VehicleService.Application.DTOs.VehicleSummaryDto needs to have a constructor with 0 args or only optional args. Validate your configuration for details. (Parameter 'type')
+   at lambda_method157(Closure, Object, IEnumerable`1, ResolutionContext)
+   --- End of inner exception stack trace ---
+   at lambda_method157(Closure, Object, IEnumerable`1, ResolutionContext)
+   at VehicleService.Application.Queries.GetVehiclesPagedQueryHandler.Handle(GetVehiclesPagedQuery q, CancellationToken ct) in C:\Users\laxit-pc\source\repos\CourierDeliverySystem\services\VehicleService\VehicleService.Application\Queries\GetVehiclesPagedQuery.cs:line 39
+   at VehicleService.Application.Behaviors.PerformanceBehavior`2.Handle(TRequest request, RequestHandlerDelegate`1 next, CancellationToken ct) in C:\Users\laxit-pc\source\repos\CourierDeliverySystem\services\VehicleService\VehicleService.Application\Behaviors\PerformanceBehavior.cs:line 19
+   at VehicleService.Application.Behaviors.ValidationBehavior`2.Handle(TRequest request, RequestHandlerDelegate`1 next, CancellationToken ct) in C:\Users\laxit-pc\source\repos\CourierDeliverySystem\services\VehicleService\VehicleService.Application\Behaviors\ValidationBehavior.cs:line 21
+   at VehicleService.Application.Behaviors.LoggingBehavior`2.Handle(TRequest request, RequestHandlerDelegate`1 next, CancellationToken ct) in C:\Users\laxit-pc\source\repos\CourierDeliverySystem\services\VehicleService\VehicleService.Application\Behaviors\LoggingBehavior.cs:line 22
+2026-03-08 07:45:57.691 +05:30 [WRN] Sensitive data logging is enabled. Log entries and exception messages may include sensitive application data; this mode should only be enabled during development.
+2026-03-08 07:46:03.963 +05:30 [INF] [START] GetVehiclesPagedQuery
+2026-03-08 07:46:13.954 +05:30 [WRN] [SLOW] GetVehiclesPagedQuery took 9946ms
+2026-03-08 07:46:13.957 +05:30 [INF] [END]   GetVehiclesPagedQuery (9997ms)
+2026-03-08 07:46:14.033 +05:30 [INF] HTTP GET /api/Vehicles responded 200 in 10198.2070 ms
+2026-03-08 07:46:21.398 +05:30 [INF] [START] GetAvailableVehiclesQuery
+2026-03-08 07:46:21.595 +05:30 [INF] [END]   GetAvailableVehiclesQuery (197ms)
+2026-03-08 07:46:21.602 +05:30 [INF] HTTP GET /api/Vehicles/available responded 200 in 219.7656 ms
+2026-03-08 07:54:00.225 +05:30 [WRN] Sensitive data logging is enabled. Log entries and exception messages may include sensitive application data; this mode should only be enabled during development.
+2026-03-08 07:54:19.741 +05:30 [INF] [START] GetVehiclesPagedQuery
+2026-03-08 07:54:28.012 +05:30 [WRN] [SLOW] GetVehiclesPagedQuery took 8251ms
+2026-03-08 07:54:28.015 +05:30 [INF] [END]   GetVehiclesPagedQuery (8275ms)
+2026-03-08 07:54:28.067 +05:30 [INF] HTTP GET /api/Vehicles responded 200 in 8406.9912 ms
+2026-03-08 08:18:12.639 +05:30 [WRN] Sensitive data logging is enabled. Log entries and exception messages may include sensitive application data; this mode should only be enabled during development.
+2026-03-08 08:22:42.697 +05:30 [WRN] Sensitive data logging is enabled. Log entries and exception messages may include sensitive application data; this mode should only be enabled during development.
+2026-03-08 08:27:20.437 +05:30 [WRN] Sensitive data logging is enabled. Log entries and exception messages may include sensitive application data; this mode should only be enabled during development.
+2026-03-08 09:05:16.969 +05:30 [WRN] Sensitive data logging is enabled. Log entries and exception messages may include sensitive application data; this mode should only be enabled during development.
+2026-03-08 09:07:55.672 +05:30 [WRN] Sensitive data logging is enabled. Log entries and exception messages may include sensitive application data; this mode should only be enabled during development.
+2026-03-08 09:09:06.077 +05:30 [WRN] Sensitive data logging is enabled. Log entries and exception messages may include sensitive application data; this mode should only be enabled during development.
+2026-03-08 09:10:32.164 +05:30 [WRN] Sensitive data logging is enabled. Log entries and exception messages may include sensitive application data; this mode should only be enabled during development.
+2026-03-08 09:14:04.454 +05:30 [WRN] Sensitive data logging is enabled. Log entries and exception messages may include sensitive application data; this mode should only be enabled during development.
+2026-03-08 09:15:28.325 +05:30 [WRN] Sensitive data logging is enabled. Log entries and exception messages may include sensitive application data; this mode should only be enabled during development.
+2026-03-08 09:25:09.144 +05:30 [WRN] Sensitive data logging is enabled. Log entries and exception messages may include sensitive application data; this mode should only be enabled during development.
+2026-03-08 09:38:31.552 +05:30 [WRN] Sensitive data logging is enabled. Log entries and exception messages may include sensitive application data; this mode should only be enabled during development.
+2026-03-08 09:41:13.786 +05:30 [WRN] Sensitive data logging is enabled. Log entries and exception messages may include sensitive application data; this mode should only be enabled during development.
+2026-03-08 09:43:57.583 +05:30 [WRN] Sensitive data logging is enabled. Log entries and exception messages may include sensitive application data; this mode should only be enabled during development.
+2026-03-08 09:49:50.469 +05:30 [WRN] Sensitive data logging is enabled. Log entries and exception messages may include sensitive application data; this mode should only be enabled during development.
+2026-03-08 09:55:02.176 +05:30 [WRN] Sensitive data logging is enabled. Log entries and exception messages may include sensitive application data; this mode should only be enabled during development.
+2026-03-08 09:59:14.129 +05:30 [WRN] Sensitive data logging is enabled. Log entries and exception messages may include sensitive application data; this mode should only be enabled during development.
+2026-03-08 10:10:32.417 +05:30 [WRN] Sensitive data logging is enabled. Log entries and exception messages may include sensitive application data; this mode should only be enabled during development.
+2026-03-08 10:15:37.599 +05:30 [WRN] Sensitive data logging is enabled. Log entries and exception messages may include sensitive application data; this mode should only be enabled during development.
+2026-03-08 10:16:00.800 +05:30 [INF] [START] GetAvailableVehiclesQuery
+2026-03-08 10:16:01.972 +05:30 [WRN] [SLOW] GetAvailableVehiclesQuery took 1157ms
+2026-03-08 10:16:01.978 +05:30 [INF] [END]   GetAvailableVehiclesQuery (1180ms)
+2026-03-08 10:16:02.029 +05:30 [INF] HTTP GET /api/vehicles/available responded 200 in 1295.6734 ms
+2026-03-08 10:16:12.837 +05:30 [INF] [START] GetVehiclesPagedQuery
+2026-03-08 10:16:13.351 +05:30 [INF] [END]   GetVehiclesPagedQuery (514ms)
+2026-03-08 10:16:13.387 +05:30 [INF] HTTP GET /api/vehicles responded 200 in 605.2098 ms
+2026-03-08 10:16:26.976 +05:30 [INF] [START] GetVehicleByIdQuery
+2026-03-08 10:16:27.202 +05:30 [INF] [END]   GetVehicleByIdQuery (226ms)
+2026-03-08 10:16:27.218 +05:30 [INF] HTTP GET /api/vehicles/00000000-0000-0000-0000-000000000001 responded 200 in 259.4466 ms
+2026-03-08 10:30:13.020 +05:30 [WRN] Sensitive data logging is enabled. Log entries and exception messages may include sensitive application data; this mode should only be enabled during development.
+2026-03-08 10:35:15.169 +05:30 [WRN] Sensitive data logging is enabled. Log entries and exception messages may include sensitive application data; this mode should only be enabled during development.
+2026-03-08 10:44:14.865 +05:30 [WRN] Sensitive data logging is enabled. Log entries and exception messages may include sensitive application data; this mode should only be enabled during development.
+2026-03-08 10:46:37.278 +05:30 [WRN] Sensitive data logging is enabled. Log entries and exception messages may include sensitive application data; this mode should only be enabled during development.
+2026-03-08 10:49:08.012 +05:30 [WRN] Sensitive data logging is enabled. Log entries and exception messages may include sensitive application data; this mode should only be enabled during development.
+2026-03-08 10:53:04.104 +05:30 [WRN] Sensitive data logging is enabled. Log entries and exception messages may include sensitive application data; this mode should only be enabled during development.
+2026-03-08 10:56:27.279 +05:30 [WRN] Sensitive data logging is enabled. Log entries and exception messages may include sensitive application data; this mode should only be enabled during development.
+2026-03-08 11:05:29.036 +05:30 [WRN] Sensitive data logging is enabled. Log entries and exception messages may include sensitive application data; this mode should only be enabled during development.
+2026-03-08 11:08:31.425 +05:30 [WRN] Sensitive data logging is enabled. Log entries and exception messages may include sensitive application data; this mode should only be enabled during development.
+2026-03-08 11:10:33.797 +05:30 [WRN] Sensitive data logging is enabled. Log entries and exception messages may include sensitive application data; this mode should only be enabled during development.
+2026-03-08 11:11:50.156 +05:30 [WRN] Sensitive data logging is enabled. Log entries and exception messages may include sensitive application data; this mode should only be enabled during development.
+2026-03-08 11:14:36.332 +05:30 [WRN] Sensitive data logging is enabled. Log entries and exception messages may include sensitive application data; this mode should only be enabled during development.
+2026-03-08 11:19:31.526 +05:30 [WRN] Sensitive data logging is enabled. Log entries and exception messages may include sensitive application data; this mode should only be enabled during development.
+2026-03-08 11:21:46.254 +05:30 [WRN] Sensitive data logging is enabled. Log entries and exception messages may include sensitive application data; this mode should only be enabled during development.
+2026-03-08 11:24:52.246 +05:30 [WRN] Sensitive data logging is enabled. Log entries and exception messages may include sensitive application data; this mode should only be enabled during development.
+2026-03-08 11:28:31.395 +05:30 [WRN] Sensitive data logging is enabled. Log entries and exception messages may include sensitive application data; this mode should only be enabled during development.
+2026-03-08 11:31:28.701 +05:30 [WRN] Sensitive data logging is enabled. Log entries and exception messages may include sensitive application data; this mode should only be enabled during development.
+2026-03-08 12:17:49.935 +05:30 [WRN] Sensitive data logging is enabled. Log entries and exception messages may include sensitive application data; this mode should only be enabled during development.
+2026-03-08 12:20:09.844 +05:30 [WRN] Sensitive data logging is enabled. Log entries and exception messages may include sensitive application data; this mode should only be enabled during development.
+2026-03-08 12:22:55.177 +05:30 [WRN] Sensitive data logging is enabled. Log entries and exception messages may include sensitive application data; this mode should only be enabled during development.
+2026-03-08 12:24:33.456 +05:30 [WRN] Sensitive data logging is enabled. Log entries and exception messages may include sensitive application data; this mode should only be enabled during development.
+2026-03-08 12:28:33.921 +05:30 [WRN] Sensitive data logging is enabled. Log entries and exception messages may include sensitive application data; this mode should only be enabled during development.
+2026-03-08 12:30:34.375 +05:30 [WRN] Sensitive data logging is enabled. Log entries and exception messages may include sensitive application data; this mode should only be enabled during development.
+2026-03-08 12:38:40.828 +05:30 [WRN] Sensitive data logging is enabled. Log entries and exception messages may include sensitive application data; this mode should only be enabled during development.
+2026-03-08 12:49:46.798 +05:30 [WRN] Sensitive data logging is enabled. Log entries and exception messages may include sensitive application data; this mode should only be enabled during development.
+2026-03-08 12:50:25.723 +05:30 [INF] [START] GetAvailableVehiclesQuery
+2026-03-08 12:50:26.453 +05:30 [WRN] [SLOW] GetAvailableVehiclesQuery took 723ms
+2026-03-08 12:50:26.456 +05:30 [INF] [END]   GetAvailableVehiclesQuery (734ms)
+2026-03-08 12:50:26.490 +05:30 [INF] HTTP GET /api/vehicles/available responded 200 in 803.3213 ms
+2026-03-08 12:51:41.007 +05:30 [WRN] Sensitive data logging is enabled. Log entries and exception messages may include sensitive application data; this mode should only be enabled during development.
+2026-03-08 12:52:01.524 +05:30 [INF] [START] GetAvailableVehiclesQuery
+2026-03-08 12:52:02.309 +05:30 [WRN] [SLOW] GetAvailableVehiclesQuery took 773ms
+2026-03-08 12:52:02.314 +05:30 [INF] [END]   GetAvailableVehiclesQuery (793ms)
+2026-03-08 12:52:02.354 +05:30 [INF] HTTP GET /api/vehicles/available responded 200 in 883.8539 ms
+2026-03-08 12:53:13.503 +05:30 [INF] [START] GetAvailableVehiclesQuery
+2026-03-08 12:53:13.675 +05:30 [INF] [END]   GetAvailableVehiclesQuery (171ms)
+2026-03-08 12:53:13.679 +05:30 [INF] HTTP GET /api/vehicles/available responded 200 in 214.5650 ms
+2026-03-08 12:55:46.079 +05:30 [INF] [START] GetAvailableVehiclesQuery
+2026-03-08 12:55:46.099 +05:30 [INF] [END]   GetAvailableVehiclesQuery (19ms)
+2026-03-08 12:55:46.100 +05:30 [INF] HTTP GET /api/vehicles/available responded 200 in 22.3883 ms
+2026-03-08 12:56:16.891 +05:30 [INF] [START] GetAvailableVehiclesQuery
+2026-03-08 12:56:16.921 +05:30 [INF] [END]   GetAvailableVehiclesQuery (29ms)
+2026-03-08 12:56:16.922 +05:30 [INF] HTTP GET /api/vehicles/available responded 200 in 30.7954 ms
+2026-03-08 13:04:50.360 +05:30 [INF] [START] GetAvailableVehiclesQuery
+2026-03-08 13:04:50.454 +05:30 [INF] [END]   GetAvailableVehiclesQuery (93ms)
+2026-03-08 13:04:50.454 +05:30 [INF] HTTP GET /api/vehicles/available responded 200 in 94.9843 ms
+2026-03-08 13:06:30.185 +05:30 [INF] [START] GetAvailableVehiclesQuery
+2026-03-08 13:06:30.195 +05:30 [INF] [END]   GetAvailableVehiclesQuery (10ms)
+2026-03-08 13:06:30.196 +05:30 [INF] HTTP GET /api/vehicles/available responded 200 in 11.5086 ms
+2026-03-08 13:12:46.274 +05:30 [WRN] Sensitive data logging is enabled. Log entries and exception messages may include sensitive application data; this mode should only be enabled during development.
+2026-03-08 13:14:23.317 +05:30 [WRN] Sensitive data logging is enabled. Log entries and exception messages may include sensitive application data; this mode should only be enabled during development.
+2026-03-08 13:15:46.073 +05:30 [INF] [START] GetAvailableVehiclesQuery
+2026-03-08 13:15:46.985 +05:30 [WRN] [SLOW] GetAvailableVehiclesQuery took 905ms
+2026-03-08 13:15:46.988 +05:30 [INF] [END]   GetAvailableVehiclesQuery (915ms)
+2026-03-08 13:15:47.013 +05:30 [INF] HTTP GET /api/vehicles/available responded 200 in 978.3363 ms
+2026-03-08 13:16:57.235 +05:30 [WRN] Sensitive data logging is enabled. Log entries and exception messages may include sensitive application data; this mode should only be enabled during development.
+2026-03-08 13:17:40.703 +05:30 [INF] [START] GetAvailableVehiclesQuery
+2026-03-08 13:17:41.372 +05:30 [WRN] [SLOW] GetAvailableVehiclesQuery took 662ms
+2026-03-08 13:17:41.375 +05:30 [INF] [END]   GetAvailableVehiclesQuery (673ms)
+2026-03-08 13:17:41.396 +05:30 [INF] HTTP GET /api/vehicles/available responded 200 in 733.8873 ms
+2026-03-08 13:19:23.212 +05:30 [INF] [START] GetAvailableVehiclesQuery
+2026-03-08 13:19:23.284 +05:30 [INF] [END]   GetAvailableVehiclesQuery (72ms)
+2026-03-08 13:19:23.285 +05:30 [INF] HTTP GET /api/vehicles/available responded 200 in 102.3794 ms
+2026-03-08 13:19:41.279 +05:30 [INF] [START] GetAvailableVehiclesQuery
+2026-03-08 13:19:41.289 +05:30 [INF] [END]   GetAvailableVehiclesQuery (9ms)
+2026-03-08 13:19:41.290 +05:30 [INF] HTTP GET /api/vehicles/available responded 200 in 11.4734 ms
+2026-03-08 13:28:00.362 +05:30 [INF] [START] GetAvailableVehiclesQuery
+2026-03-08 13:28:00.445 +05:30 [INF] [END]   GetAvailableVehiclesQuery (82ms)
+2026-03-08 13:28:00.446 +05:30 [INF] HTTP GET /api/vehicles/available responded 200 in 85.2489 ms
+2026-03-08 13:29:45.687 +05:30 [INF] [START] GetAvailableVehiclesQuery
+2026-03-08 13:29:45.701 +05:30 [INF] [END]   GetAvailableVehiclesQuery (14ms)
+2026-03-08 13:29:45.702 +05:30 [INF] HTTP GET /api/vehicles/available responded 200 in 16.0679 ms
+2026-03-08 13:39:44.340 +05:30 [WRN] Sensitive data logging is enabled. Log entries and exception messages may include sensitive application data; this mode should only be enabled during development.
+2026-03-08 13:50:35.223 +05:30 [WRN] Sensitive data logging is enabled. Log entries and exception messages may include sensitive application data; this mode should only be enabled during development.
+2026-03-08 14:37:37.475 +05:30 [WRN] Sensitive data logging is enabled. Log entries and exception messages may include sensitive application data; this mode should only be enabled during development.
+2026-03-08 14:40:13.291 +05:30 [WRN] Sensitive data logging is enabled. Log entries and exception messages may include sensitive application data; this mode should only be enabled during development.
+2026-03-08 15:06:13.521 +05:30 [WRN] Sensitive data logging is enabled. Log entries and exception messages may include sensitive application data; this mode should only be enabled during development.
+2026-03-08 15:51:21.516 +05:30 [WRN] Sensitive data logging is enabled. Log entries and exception messages may include sensitive application data; this mode should only be enabled during development.
+2026-03-08 16:02:53.824 +05:30 [WRN] Sensitive data logging is enabled. Log entries and exception messages may include sensitive application data; this mode should only be enabled during development.
+2026-03-08 16:06:46.157 +05:30 [WRN] Sensitive data logging is enabled. Log entries and exception messages may include sensitive application data; this mode should only be enabled during development.
+2026-03-08 16:08:41.329 +05:30 [WRN] Sensitive data logging is enabled. Log entries and exception messages may include sensitive application data; this mode should only be enabled during development.
+2026-03-08 16:10:00.645 +05:30 [WRN] Sensitive data logging is enabled. Log entries and exception messages may include sensitive application data; this mode should only be enabled during development.

@@ -1,0 +1,568 @@
+{
+  "GlobalConfiguration": {
+    "BaseUrl": "https://localhost:44399",
+    "RequestIdKey": "X-Correlation-Id",
+    "DownstreamScheme": "https",
+    "ServiceDiscoveryProvider": {
+      "Namespace": "courier"
+    },
+    "HttpHandlerOptions": {
+      "AllowAutoRedirect": false,
+      "UseCookieContainer": false,
+      "UseTracing": false,
+      "MaxConnectionsPerServer": 100
+    },
+    "QoSOptions": {
+      "ExceptionsAllowedBeforeBreaking": 5,
+      "DurationOfBreak": 30000,
+      "TimeoutValue": 10000
+    },
+    "RateLimitOptions": {
+      "ClientIdHeader": "X-Client-Id",
+      "QuotaExceededMessage": "Too many requests. Please slow down.",
+      "HttpStatusCode": 429,
+      "DisableRateLimitHeaders": true
+    }
+  },
+
+  "Routes": [
+
+    // ══════════════════════════════════════════════════════════════════════════
+    // PACKAGE SERVICE  →  https://localhost:44398/
+    // ══════════════════════════════════════════════════════════════════════════
+
+    // GET  /api/packages          — list (paginated)
+    {
+      "UpstreamPathTemplate": "/api/packages",
+      "UpstreamHttpMethod": [ "GET" ],
+      "DownstreamPathTemplate": "/api/packages",
+      "DownstreamScheme": "https",
+      "DownstreamHostAndPorts": [
+        {
+          "Host": "localhost",
+          "Port": 44398
+        }
+      ],
+      "AddHeadersToRequest": {
+        "X-Forwarded-By": "Courier.ApiGateway",
+        "X-Gateway-Version": "1.0"
+      },
+      "RateLimitOptions": {
+        "EnableRateLimiting": false,
+        "Period": "1s",
+        "PeriodTimespan": 1,
+        "Limit": 50
+      },
+      "QoSOptions": {
+        "ExceptionsAllowedBeforeBreaking": 5,
+        "DurationOfBreak": 30000,
+        "TimeoutValue": 10000
+      },
+      "SwaggerKey": "packages",
+      "Key": "packages-list"
+    },
+
+    // GET  /api/packages/active
+    {
+      "UpstreamPathTemplate": "/api/packages/active",
+      "UpstreamHttpMethod": [ "GET" ],
+      "DownstreamPathTemplate": "/api/packages/active",
+      "DownstreamScheme": "https",
+      "DownstreamHostAndPorts": [
+        {
+          "Host": "localhost",
+          "Port": 44398
+        }
+      ],
+      "AddHeadersToRequest": {
+        "X-Forwarded-By": "Courier.ApiGateway"
+      },
+      "RateLimitOptions": {
+        "EnableRateLimiting": false,
+        "Period": "1s",
+        "PeriodTimespan": 1,
+        "Limit": 50
+      },
+      "SwaggerKey": "packages"
+    },
+
+    // GET /api/packages/track/{trackingNumber}
+    {
+      "UpstreamPathTemplate": "/api/packages/track/{trackingNumber}",
+      "UpstreamHttpMethod": [ "GET" ],
+      "DownstreamPathTemplate": "/api/packages/track/{trackingNumber}",
+      "DownstreamScheme": "https",
+      "DownstreamHostAndPorts": [
+        {
+          "Host": "localhost",
+          "Port": 44398
+        }
+      ],
+      "AddHeadersToRequest": {
+        "X-Forwarded-By": "Courier.ApiGateway"
+      },
+      "RateLimitOptions": {
+        "EnableRateLimiting": false,
+        "Period": "1s",
+        "PeriodTimespan": 1,
+        "Limit": 50
+      },
+      "SwaggerKey": "packages"
+    },
+
+    // GET | PUT | DELETE  /api/packages/{id}
+    {
+      "UpstreamPathTemplate": "/api/packages/{id}",
+      "UpstreamHttpMethod": [ "GET", "PUT", "DELETE" ],
+      "DownstreamPathTemplate": "/api/packages/{id}",
+      "DownstreamScheme": "https",
+      "DownstreamHostAndPorts": [
+        {
+          "Host": "localhost",
+          "Port": 44398
+        }
+      ],
+      "AddHeadersToRequest": {
+        "X-Forwarded-By": "Courier.ApiGateway"
+      },
+      "RateLimitOptions": {
+        "EnableRateLimiting": false,
+        "Period": "1s",
+        "PeriodTimespan": 1,
+        "Limit": 50
+      },
+      "SwaggerKey": "packages"
+    },
+
+    // PATCH /api/packages/{id}/status
+    {
+      "UpstreamPathTemplate": "/api/packages/{id}/status",
+      "UpstreamHttpMethod": [ "PATCH" ],
+      "DownstreamPathTemplate": "/api/packages/{id}/status",
+      "DownstreamScheme": "https",
+      "DownstreamHostAndPorts": [
+        {
+          "Host": "localhost",
+          "Port": 44398
+        }
+      ],
+      "AddHeadersToRequest": {
+        "X-Forwarded-By": "Courier.ApiGateway"
+      },
+      "RateLimitOptions": {
+        "EnableRateLimiting": false,
+        "Period": "1s",
+        "PeriodTimespan": 1,
+        "Limit": 50
+      },
+      "SwaggerKey": "packages"
+    },
+
+    // POST /api/packages
+    {
+      "UpstreamPathTemplate": "/api/packages",
+      "UpstreamHttpMethod": [ "POST" ],
+      "DownstreamPathTemplate": "/api/packages",
+      "DownstreamScheme": "https",
+      "DownstreamHostAndPorts": [
+        {
+          "Host": "localhost",
+          "Port": 44398
+        }
+      ],
+      "AddHeadersToRequest": {
+        "X-Forwarded-By": "Courier.ApiGateway"
+      },
+      "RateLimitOptions": {
+        "EnableRateLimiting": false,
+        "Period": "1s",
+        "PeriodTimespan": 1,
+        "Limit": 20
+      },
+      "SwaggerKey": "packages"
+    },
+
+
+    // ══════════════════════════════════════════════════════════════════════════
+    // OFFER SERVICE  →  https://localhost:44383/
+    // ══════════════════════════════════════════════════════════════════════════
+
+    // POST /api/offers/validate  (core inter-service endpoint — higher rate limit)
+    {
+      "UpstreamPathTemplate": "/api/offers/validate",
+      "UpstreamHttpMethod": [ "POST" ],
+      "DownstreamPathTemplate": "/api/offers/validate",
+      "DownstreamScheme": "https",
+      "DownstreamHostAndPorts": [
+        {
+          "Host": "localhost",
+          "Port": 44383
+        }
+      ],
+      "AddHeadersToRequest": {
+        "X-Forwarded-By": "Courier.ApiGateway"
+      },
+      "RateLimitOptions": {
+        "EnableRateLimiting": false,
+        "Period": "1s",
+        "PeriodTimespan": 1,
+        "Limit": 100
+      },
+      "QoSOptions": {
+        "ExceptionsAllowedBeforeBreaking": 5,
+        "DurationOfBreak": 30000,
+        "TimeoutValue": 5000
+      },
+      "SwaggerKey": "offers"
+    },
+
+    // ══════════════════════════════════════════════════════════════════════════
+    // DELIVERY SERVICE  →  https://localhost:44338/
+    // ══════════════════════════════════════════════════════════════════════════
+
+    // POST /api/delivery/calculate
+    {
+      "UpstreamPathTemplate": "/api/delivery/calculate",
+      "UpstreamHttpMethod": [ "POST" ],
+      "DownstreamPathTemplate": "/api/delivery/calculate",
+      "DownstreamScheme": "https",
+      "DownstreamHostAndPorts": [
+        {
+          "Host": "localhost",
+          "Port": 44338
+        }
+      ],
+      "AddHeadersToRequest": {
+        "X-Forwarded-By": "Courier.ApiGateway"
+      },
+      "RateLimitOptions": {
+        "EnableRateLimiting": false,
+        "Period": "1s",
+        "PeriodTimespan": 1,
+        "Limit": 50
+      },
+      "SwaggerKey": "delivery"
+    },
+
+    // POST /api/delivery/schedule
+    {
+      "UpstreamPathTemplate": "/api/delivery/schedule",
+      "UpstreamHttpMethod": [ "POST" ],
+      "DownstreamPathTemplate": "/api/delivery/schedule",
+      "DownstreamScheme": "https",
+      "DownstreamHostAndPorts": [
+        {
+          "Host": "localhost",
+          "Port": 44338
+        }
+      ],
+      "AddHeadersToRequest": {
+        "X-Forwarded-By": "Courier.ApiGateway"
+      },
+      "RateLimitOptions": {
+        "EnableRateLimiting": false,
+        "Period": "1s",
+        "PeriodTimespan": 1,
+        "Limit": 50
+      },
+      "SwaggerKey": "delivery"
+    },
+
+    // GET  /api/delivery  (paged list)
+    {
+      "UpstreamPathTemplate": "/api/delivery",
+      "UpstreamHttpMethod": [ "GET" ],
+      "DownstreamPathTemplate": "/api/delivery",
+      "DownstreamScheme": "https",
+      "DownstreamHostAndPorts": [
+        {
+          "Host": "localhost",
+          "Port": 44338
+        }
+      ],
+      "AddHeadersToRequest": {
+        "X-Forwarded-By": "Courier.ApiGateway"
+      },
+      "RateLimitOptions": {
+        "EnableRateLimiting": false,
+        "Period": "1s",
+        "PeriodTimespan": 1,
+        "Limit": 50
+      },
+      "SwaggerKey": "delivery"
+    },
+
+    // GET  /api/delivery/{id}
+    {
+      "UpstreamPathTemplate": "/api/delivery/{id}",
+      "UpstreamHttpMethod": [ "GET" ],
+      "DownstreamPathTemplate": "/api/delivery/{id}",
+      "DownstreamScheme": "https",
+      "DownstreamHostAndPorts": [
+        {
+          "Host": "localhost",
+          "Port": 44338
+        }
+      ],
+      "AddHeadersToRequest": {
+        "X-Forwarded-By": "Courier.ApiGateway"
+      },
+      "RateLimitOptions": {
+        "EnableRateLimiting": false,
+        "Period": "1s",
+        "PeriodTimespan": 1,
+        "Limit": 50
+      },
+      "SwaggerKey": "delivery"
+    },
+
+    // GET  /api/delivery/by-package/{packageId}
+    {
+      "UpstreamPathTemplate": "/api/delivery/by-package/{packageId}",
+      "UpstreamHttpMethod": [ "GET" ],
+      "DownstreamPathTemplate": "/api/delivery/by-package/{packageId}",
+      "DownstreamScheme": "https",
+      "DownstreamHostAndPorts": [
+        {
+          "Host": "localhost",
+          "Port": 44338
+        }
+      ],
+      "AddHeadersToRequest": {
+        "X-Forwarded-By": "Courier.ApiGateway"
+      },
+      "RateLimitOptions": {
+        "EnableRateLimiting": false,
+        "Period": "1s",
+        "PeriodTimespan": 1,
+        "Limit": 50
+      },
+      "SwaggerKey": "delivery"
+    },
+
+    // PATCH /api/delivery/{id}/dispatch | complete | fail
+    {
+      "UpstreamPathTemplate": "/api/delivery/{id}/{action}",
+      "UpstreamHttpMethod": [ "PATCH" ],
+      "DownstreamPathTemplate": "/api/delivery/{id}/{action}",
+      "DownstreamScheme": "https",
+      "DownstreamHostAndPorts": [
+        {
+          "Host": "localhost",
+          "Port": 44338
+        }
+      ],
+      "AddHeadersToRequest": {
+        "X-Forwarded-By": "Courier.ApiGateway"
+      },
+      "RateLimitOptions": {
+        "EnableRateLimiting": false,
+        "Period": "1s",
+        "PeriodTimespan": 1,
+        "Limit": 50
+      },
+      "SwaggerKey": "delivery"
+    },
+
+
+    // ══════════════════════════════════════════════════════════════════════════
+    // VEHICLE SERVICE  →  https://localhost:44356
+    // ══════════════════════════════════════════════════════════════════════════
+
+    // GET /api/vehicles/available  (primary endpoint for Delivery Service)
+    {
+      "UpstreamPathTemplate": "/api/vehicles/available",
+      "UpstreamHttpMethod": [ "GET" ],
+      "DownstreamPathTemplate": "/api/vehicles/available",
+      "DownstreamScheme": "https",
+      "DownstreamHostAndPorts": [
+        {
+          "Host": "localhost",
+          "Port": 44356
+        }
+      ],
+      "CacheOptions": {
+        "TtlSeconds": 10,
+        "Region": "vehicles-available"
+      },
+      "AddHeadersToRequest": {
+        "X-Forwarded-By": "Courier.ApiGateway"
+      },
+      "RateLimitOptions": {
+        "EnableRateLimiting": false,
+        "Period": "1s",
+        "PeriodTimespan": 1,
+        "Limit": 50
+      },
+      "SwaggerKey": "vehicles"
+    },
+
+    // GET  /api/vehicles  (paged list)
+    {
+      "UpstreamPathTemplate": "/api/vehicles",
+      "UpstreamHttpMethod": [ "GET" ],
+      "DownstreamPathTemplate": "/api/vehicles",
+      "DownstreamScheme": "https",
+      "DownstreamHostAndPorts": [
+        {
+          "Host": "localhost",
+          "Port": 44356
+        }
+      ],
+      "AddHeadersToRequest": {
+        "X-Forwarded-By": "Courier.ApiGateway"
+      },
+      "RateLimitOptions": {
+        "EnableRateLimiting": false,
+        "Period": "1s",
+        "PeriodTimespan": 1,
+        "Limit": 50
+      },
+      "SwaggerKey": "vehicles"
+    },
+
+    // POST /api/vehicles
+    {
+      "UpstreamPathTemplate": "/api/vehicles",
+      "UpstreamHttpMethod": [ "POST" ],
+      "DownstreamPathTemplate": "/api/vehicles",
+      "DownstreamScheme": "https",
+      "DownstreamHostAndPorts": [
+        {
+          "Host": "localhost",
+          "Port": 44356
+        }
+      ],
+      "AddHeadersToRequest": {
+        "X-Forwarded-By": "Courier.ApiGateway"
+      },
+      "RateLimitOptions": {
+        "EnableRateLimiting": false,
+        "Period": "1s",
+        "PeriodTimespan": 1,
+        "Limit": 50
+      },
+      "SwaggerKey": "vehicles"
+    },
+
+    // GET /api/vehicles/registration/{reg}
+    {
+      "UpstreamPathTemplate": "/api/vehicles/registration/{reg}",
+      "UpstreamHttpMethod": [ "GET" ],
+      "DownstreamPathTemplate": "/api/vehicles/registration/{reg}",
+      "DownstreamScheme": "https",
+      "DownstreamHostAndPorts": [
+        {
+          "Host": "localhost",
+          "Port": 44356
+        }
+      ],
+      "AddHeadersToRequest": {
+        "X-Forwarded-By": "Courier.ApiGateway"
+      },
+      "RateLimitOptions": {
+        "EnableRateLimiting": false,
+        "Period": "1s",
+        "PeriodTimespan": 1,
+        "Limit": 50
+      },
+      "SwaggerKey": "vehicles"
+    },
+
+    // GET | PUT | DELETE  /api/vehicles/{id}
+    {
+      "UpstreamPathTemplate": "/api/vehicles/{id}",
+      "UpstreamHttpMethod": [ "GET", "PUT", "DELETE" ],
+      "DownstreamPathTemplate": "/api/vehicles/{id}",
+      "DownstreamScheme": "https",
+      "DownstreamHostAndPorts": [
+        {
+          "Host": "localhost",
+          "Port": 44356
+        }
+      ],
+      "AddHeadersToRequest": {
+        "X-Forwarded-By": "Courier.ApiGateway"
+      },
+      "RateLimitOptions": {
+        "EnableRateLimiting": false,
+        "Period": "1s",
+        "PeriodTimespan": 1,
+        "Limit": 50
+      },
+      "SwaggerKey": "vehicles"
+    },
+
+    // GET /api/vehicles/{id}/history
+    {
+      "UpstreamPathTemplate": "/api/vehicles/{id}/history",
+      "UpstreamHttpMethod": [ "GET" ],
+      "DownstreamPathTemplate": "/api/vehicles/{id}/history",
+      "DownstreamScheme": "https",
+      "DownstreamHostAndPorts": [
+        {
+          "Host": "localhost",
+          "Port": 44356
+        }
+      ],
+      "AddHeadersToRequest": {
+        "X-Forwarded-By": "Courier.ApiGateway"
+      },
+      "RateLimitOptions": {
+        "EnableRateLimiting": false,
+        "Period": "1s",
+        "PeriodTimespan": 1,
+        "Limit": 50
+      },
+      "SwaggerKey": "vehicles"
+    }     
+  ],
+
+  // ── Swagger endpoints consumed by MMLib.SwaggerForOcelot ────────────────────
+  "SwaggerEndPoints": [
+    {
+      "Key": "packages",
+      "TransformByOcelotConfig": false,
+      "Config": [
+        {
+          "Name": "Package Service",
+          "Version": "v1",
+          "Url": "https://localhost:44398/swagger/v1/swagger.json"
+        }
+      ]
+    },
+    {
+      "Key": "offers",
+      "TransformByOcelotConfig": false,
+      "Config": [
+        {
+          "Name": "Offer Service",
+          "Version": "v1",
+          "Url": "https://localhost:44383/swagger/v1/swagger.json"
+        }
+      ]
+    },
+    {
+      "Key": "delivery",
+      "TransformByOcelotConfig": false,
+      "Config": [
+        {
+          "Name": "Delivery Service",
+          "Version": "v1",
+          "Url": "https://localhost:44338/swagger/v1/swagger.json"
+        }
+      ]
+    },
+    {
+      "Key": "vehicles",
+      "TransformByOcelotConfig": false,
+      "Config": [
+        {
+          "Name": "Vehicle Service",
+          "Version": "v1",
+          "Url": "https://localhost:44356/swagger/v1/swagger.json"
+        }
+      ]
+    }
+  ]
+}

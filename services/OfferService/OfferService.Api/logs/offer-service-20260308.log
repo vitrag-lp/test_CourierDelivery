@@ -1,0 +1,273 @@
+2026-03-08 07:59:55.743 +05:30 [INF] [START] GetOffersPagedQuery
+2026-03-08 07:59:57.199 +05:30 [WRN] [SLOW] GetOffersPagedQuery took 1322ms
+2026-03-08 07:59:57.203 +05:30 [INF] [END]   GetOffersPagedQuery (1470ms)
+2026-03-08 07:59:57.251 +05:30 [INF] HTTP GET /api/Offers responded 200 in 1624.6138 ms
+2026-03-08 10:00:13.459 +05:30 [INF] [START] GetOffersPagedQuery
+2026-03-08 10:00:15.048 +05:30 [WRN] [SLOW] GetOffersPagedQuery took 1470ms
+2026-03-08 10:00:15.053 +05:30 [INF] [END]   GetOffersPagedQuery (1602ms)
+2026-03-08 10:00:15.112 +05:30 [INF] HTTP GET /api/offers responded 200 in 1859.9602 ms
+2026-03-08 10:00:25.474 +05:30 [INF] [START] GetActiveOffersQuery
+2026-03-08 10:00:25.678 +05:30 [INF] [END]   GetActiveOffersQuery (204ms)
+2026-03-08 10:00:25.681 +05:30 [INF] HTTP GET /api/offers/active responded 200 in 225.4392 ms
+2026-03-08 10:00:51.920 +05:30 [INF] [START] GetOfferByIdQuery
+2026-03-08 10:00:52.000 +05:30 [INF] [END]   GetOfferByIdQuery (80ms)
+2026-03-08 10:00:52.007 +05:30 [INF] HTTP GET /api/offers/00000000-0000-0000-0000-000000000003 responded 200 in 107.6318 ms
+2026-03-08 10:01:10.168 +05:30 [INF] [START] GetOfferByCodeQuery
+2026-03-08 10:01:10.225 +05:30 [INF] [END]   GetOfferByCodeQuery (57ms)
+2026-03-08 10:01:10.226 +05:30 [INF] HTTP GET /api/offers/OFR003 responded 200 in 97.2664 ms
+2026-03-08 10:42:20.292 +05:30 [INF] [START] ValidateOfferQuery
+2026-03-08 10:42:20.829 +05:30 [ERR] [ERROR] ValidateOfferQuery (543ms)
+System.OperationCanceledException: The operation was canceled.
+   at System.Threading.CancellationToken.ThrowOperationCanceledException()
+   at System.Threading.CancellationToken.ThrowIfCancellationRequested()
+   at FluentValidation.AbstractValidator`1.ValidateInternalAsync(ValidationContext`1 context, Boolean useAsync, CancellationToken cancellation) in /_/src/FluentValidation/AbstractValidator.cs:line 243
+   at FluentValidation.AbstractValidator`1.ValidateAsync(ValidationContext`1 context, CancellationToken cancellation) in /_/src/FluentValidation/AbstractValidator.cs:line 220
+   at OfferService.Application.Behaviors.ValidationBehavior`2.Handle(TRequest request, RequestHandlerDelegate`1 next, CancellationToken ct) in C:\Users\laxit-pc\source\repos\CourierDeliverySystem\services\OfferService\OfferService.Application\Behaviors\ValidationBehavior.cs:line 19
+   at OfferService.Application.Behaviors.LoggingBehavior`2.Handle(TRequest request, RequestHandlerDelegate`1 next, CancellationToken ct) in C:\Users\laxit-pc\source\repos\CourierDeliverySystem\services\OfferService\OfferService.Application\Behaviors\LoggingBehavior.cs:line 22
+2026-03-08 10:42:26.613 +05:30 [ERR] HTTP POST /api/offers/validate responded 500 in 18871.3477 ms
+System.OperationCanceledException: The operation was canceled.
+   at System.Threading.CancellationToken.ThrowOperationCanceledException()
+   at System.Threading.CancellationToken.ThrowIfCancellationRequested()
+   at FluentValidation.AbstractValidator`1.ValidateInternalAsync(ValidationContext`1 context, Boolean useAsync, CancellationToken cancellation) in /_/src/FluentValidation/AbstractValidator.cs:line 243
+   at FluentValidation.AbstractValidator`1.ValidateAsync(ValidationContext`1 context, CancellationToken cancellation) in /_/src/FluentValidation/AbstractValidator.cs:line 220
+   at OfferService.Application.Behaviors.ValidationBehavior`2.Handle(TRequest request, RequestHandlerDelegate`1 next, CancellationToken ct) in C:\Users\laxit-pc\source\repos\CourierDeliverySystem\services\OfferService\OfferService.Application\Behaviors\ValidationBehavior.cs:line 19
+   at OfferService.Application.Behaviors.LoggingBehavior`2.Handle(TRequest request, RequestHandlerDelegate`1 next, CancellationToken ct) in C:\Users\laxit-pc\source\repos\CourierDeliverySystem\services\OfferService\OfferService.Application\Behaviors\LoggingBehavior.cs:line 22
+   at OfferService.Api.Controllers.OffersController.Validate(ValidateOfferRequest req, CancellationToken ct) in C:\Users\laxit-pc\source\repos\CourierDeliverySystem\services\OfferService\OfferService.Api\Controllers\OffersController.cs:line 75
+   at lambda_method26(Closure, Object)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.AwaitableObjectResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeInnerFilterAsync()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Serilog.AspNetCore.RequestLoggingMiddleware.Invoke(HttpContext httpContext)
+2026-03-08 10:42:26.722 +05:30 [ERR] Unhandled exception for POST /api/offers/validate
+System.OperationCanceledException: The operation was canceled.
+   at System.Threading.CancellationToken.ThrowOperationCanceledException()
+   at System.Threading.CancellationToken.ThrowIfCancellationRequested()
+   at FluentValidation.AbstractValidator`1.ValidateInternalAsync(ValidationContext`1 context, Boolean useAsync, CancellationToken cancellation) in /_/src/FluentValidation/AbstractValidator.cs:line 243
+   at FluentValidation.AbstractValidator`1.ValidateAsync(ValidationContext`1 context, CancellationToken cancellation) in /_/src/FluentValidation/AbstractValidator.cs:line 220
+   at OfferService.Application.Behaviors.ValidationBehavior`2.Handle(TRequest request, RequestHandlerDelegate`1 next, CancellationToken ct) in C:\Users\laxit-pc\source\repos\CourierDeliverySystem\services\OfferService\OfferService.Application\Behaviors\ValidationBehavior.cs:line 19
+   at OfferService.Application.Behaviors.LoggingBehavior`2.Handle(TRequest request, RequestHandlerDelegate`1 next, CancellationToken ct) in C:\Users\laxit-pc\source\repos\CourierDeliverySystem\services\OfferService\OfferService.Application\Behaviors\LoggingBehavior.cs:line 22
+   at OfferService.Api.Controllers.OffersController.Validate(ValidateOfferRequest req, CancellationToken ct) in C:\Users\laxit-pc\source\repos\CourierDeliverySystem\services\OfferService\OfferService.Api\Controllers\OffersController.cs:line 75
+   at lambda_method26(Closure, Object)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.AwaitableObjectResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeInnerFilterAsync()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Serilog.AspNetCore.RequestLoggingMiddleware.Invoke(HttpContext httpContext)
+   at Swashbuckle.AspNetCore.SwaggerUI.SwaggerUIMiddleware.Invoke(HttpContext httpContext)
+   at Swashbuckle.AspNetCore.Swagger.SwaggerMiddleware.Invoke(HttpContext httpContext, ISwaggerProvider swaggerProvider)
+   at Common.Middleware.ExceptionHandlingMiddleware.InvokeAsync(HttpContext ctx) in C:\Users\laxit-pc\source\repos\CourierDeliverySystem\building-blocks\Common\Middleware\ExceptionMiddleware.cs:line 26
+2026-03-08 10:42:49.109 +05:30 [INF] [START] ValidateOfferQuery
+2026-03-08 10:42:49.288 +05:30 [INF] Validating offer 'OFR0002' — Weight=10kg  Distance=10km
+2026-03-08 10:42:50.133 +05:30 [WRN] Offer code 'OFR0002' not found — returning 0% discount
+2026-03-08 10:42:50.135 +05:30 [WRN] [SLOW] ValidateOfferQuery took 1001ms
+2026-03-08 10:42:50.136 +05:30 [INF] [END]   ValidateOfferQuery (1026ms)
+2026-03-08 10:42:50.188 +05:30 [INF] HTTP POST /api/offers/validate responded 200 in 4685.3497 ms
+2026-03-08 10:44:48.998 +05:30 [INF] [START] ValidateOfferQuery
+2026-03-08 10:44:49.295 +05:30 [INF] Validating offer 'OFR0002' — Weight=10kg  Distance=10km
+2026-03-08 10:44:50.180 +05:30 [WRN] Offer code 'OFR0002' not found — returning 0% discount
+2026-03-08 10:44:50.181 +05:30 [WRN] [SLOW] ValidateOfferQuery took 1068ms
+2026-03-08 10:44:50.182 +05:30 [INF] [END]   ValidateOfferQuery (1193ms)
+2026-03-08 10:44:50.209 +05:30 [INF] HTTP POST /api/offers/validate responded 200 in 3537.0173 ms
+2026-03-08 10:46:54.329 +05:30 [INF] [START] ValidateOfferQuery
+2026-03-08 10:46:54.550 +05:30 [INF] Validating offer 'OFR0002' — Weight=10kg  Distance=10km
+2026-03-08 10:46:55.285 +05:30 [WRN] Offer code 'OFR0002' not found — returning 0% discount
+2026-03-08 10:46:55.286 +05:30 [WRN] [SLOW] ValidateOfferQuery took 861ms
+2026-03-08 10:46:55.288 +05:30 [INF] [END]   ValidateOfferQuery (964ms)
+2026-03-08 10:46:55.322 +05:30 [INF] HTTP POST /api/offers/validate responded 200 in 3282.0050 ms
+2026-03-08 10:50:08.632 +05:30 [INF] [START] ValidateOfferQuery
+2026-03-08 10:50:08.911 +05:30 [INF] Validating offer 'OFR0002' — Weight=10kg  Distance=10km
+2026-03-08 10:50:09.798 +05:30 [WRN] Offer code 'OFR0002' not found — returning 0% discount
+2026-03-08 10:50:09.800 +05:30 [WRN] [SLOW] ValidateOfferQuery took 1039ms
+2026-03-08 10:50:09.802 +05:30 [INF] [END]   ValidateOfferQuery (1181ms)
+2026-03-08 10:50:09.845 +05:30 [INF] HTTP POST /api/offers/validate responded 200 in 3572.6952 ms
+2026-03-08 10:53:19.748 +05:30 [INF] [START] ValidateOfferQuery
+2026-03-08 10:53:20.070 +05:30 [INF] Validating offer 'OFR0002' — Weight=10kg  Distance=10km
+2026-03-08 10:53:20.810 +05:30 [WRN] Offer code 'OFR0002' not found — returning 0% discount
+2026-03-08 10:53:20.812 +05:30 [WRN] [SLOW] ValidateOfferQuery took 872ms
+2026-03-08 10:53:20.813 +05:30 [INF] [END]   ValidateOfferQuery (1086ms)
+2026-03-08 10:53:20.838 +05:30 [INF] HTTP POST /api/offers/validate responded 200 in 3644.2744 ms
+2026-03-08 10:54:05.692 +05:30 [INF] [START] ValidateOfferQuery
+2026-03-08 10:54:05.697 +05:30 [INF] Validating offer 'OFR0002' — Weight=10kg  Distance=10km
+2026-03-08 10:54:05.907 +05:30 [WRN] Offer code 'OFR0002' not found — returning 0% discount
+2026-03-08 10:54:05.907 +05:30 [INF] [END]   ValidateOfferQuery (215ms)
+2026-03-08 10:54:05.910 +05:30 [INF] HTTP POST /api/offers/validate responded 200 in 2307.1903 ms
+2026-03-08 10:56:49.388 +05:30 [INF] [START] ValidateOfferQuery
+2026-03-08 10:56:49.654 +05:30 [INF] Validating offer 'OFR0002' — Weight=10kg  Distance=10km
+2026-03-08 10:56:50.505 +05:30 [WRN] Offer code 'OFR0002' not found — returning 0% discount
+2026-03-08 10:56:50.506 +05:30 [WRN] [SLOW] ValidateOfferQuery took 1009ms
+2026-03-08 10:56:50.507 +05:30 [INF] [END]   ValidateOfferQuery (1128ms)
+2026-03-08 10:56:50.533 +05:30 [INF] HTTP POST /api/offers/validate responded 200 in 1315.4334 ms
+2026-03-08 10:58:00.230 +05:30 [INF] [START] ValidateOfferQuery
+2026-03-08 10:58:00.235 +05:30 [INF] Validating offer 'OFR0002' — Weight=10kg  Distance=10km
+2026-03-08 10:58:00.382 +05:30 [WRN] Offer code 'OFR0002' not found — returning 0% discount
+2026-03-08 10:58:00.382 +05:30 [INF] [END]   ValidateOfferQuery (152ms)
+2026-03-08 10:58:00.384 +05:30 [INF] HTTP POST /api/offers/validate responded 200 in 160.1006 ms
+2026-03-08 11:05:36.287 +05:30 [INF] [START] ValidateOfferQuery
+2026-03-08 11:05:36.548 +05:30 [INF] Validating offer 'OFR0002' — Weight=10kg  Distance=10km
+2026-03-08 11:05:37.378 +05:30 [WRN] Offer code 'OFR0002' not found — returning 0% discount
+2026-03-08 11:05:37.379 +05:30 [WRN] [SLOW] ValidateOfferQuery took 983ms
+2026-03-08 11:05:37.381 +05:30 [INF] [END]   ValidateOfferQuery (1102ms)
+2026-03-08 11:05:37.406 +05:30 [INF] HTTP POST /api/offers/validate responded 200 in 1314.7264 ms
+2026-03-08 11:07:17.314 +05:30 [INF] [START] ValidateOfferQuery
+2026-03-08 11:07:17.320 +05:30 [INF] Validating offer 'OFR0002' — Weight=10kg  Distance=10km
+2026-03-08 11:07:17.481 +05:30 [WRN] Offer code 'OFR0002' not found — returning 0% discount
+2026-03-08 11:07:17.482 +05:30 [INF] [END]   ValidateOfferQuery (168ms)
+2026-03-08 11:07:17.485 +05:30 [INF] HTTP POST /api/offers/validate responded 200 in 244.1062 ms
+2026-03-08 11:08:52.753 +05:30 [INF] [START] ValidateOfferQuery
+2026-03-08 11:08:53.016 +05:30 [INF] Validating offer 'OFR0002' — Weight=10kg  Distance=10km
+2026-03-08 11:08:53.930 +05:30 [WRN] Offer code 'OFR0002' not found — returning 0% discount
+2026-03-08 11:08:53.931 +05:30 [WRN] [SLOW] ValidateOfferQuery took 1071ms
+2026-03-08 11:08:53.933 +05:30 [INF] [END]   ValidateOfferQuery (1186ms)
+2026-03-08 11:08:53.960 +05:30 [INF] HTTP POST /api/offers/validate responded 200 in 1389.5393 ms
+2026-03-08 11:10:38.511 +05:30 [INF] [START] ValidateOfferQuery
+2026-03-08 11:10:38.805 +05:30 [INF] Validating offer 'OFR0002' — Weight=10kg  Distance=10km
+2026-03-08 11:10:40.618 +05:30 [WRN] Offer code 'OFR0002' not found — returning 0% discount
+2026-03-08 11:10:40.620 +05:30 [WRN] [SLOW] ValidateOfferQuery took 1980ms
+2026-03-08 11:10:40.621 +05:30 [INF] [END]   ValidateOfferQuery (2117ms)
+2026-03-08 11:10:40.646 +05:30 [INF] HTTP POST /api/offers/validate responded 200 in 2358.3674 ms
+2026-03-08 11:11:55.569 +05:30 [INF] [START] ValidateOfferQuery
+2026-03-08 11:11:55.915 +05:30 [INF] Validating offer 'OFR0002' — Weight=10kg  Distance=10km
+2026-03-08 11:11:56.755 +05:30 [WRN] Offer code 'OFR0002' not found — returning 0% discount
+2026-03-08 11:11:56.756 +05:30 [WRN] [SLOW] ValidateOfferQuery took 1032ms
+2026-03-08 11:11:56.757 +05:30 [INF] [END]   ValidateOfferQuery (1207ms)
+2026-03-08 11:11:56.781 +05:30 [INF] HTTP POST /api/offers/validate responded 200 in 1394.7485 ms
+2026-03-08 11:14:42.822 +05:30 [INF] [START] ValidateOfferQuery
+2026-03-08 11:14:43.220 +05:30 [INF] Validating offer 'OFR0002' — Weight=10kg  Distance=10km
+2026-03-08 11:14:44.044 +05:30 [WRN] Offer code 'OFR0002' not found — returning 0% discount
+2026-03-08 11:14:44.046 +05:30 [WRN] [SLOW] ValidateOfferQuery took 1072ms
+2026-03-08 11:14:44.047 +05:30 [INF] [END]   ValidateOfferQuery (1233ms)
+2026-03-08 11:14:44.076 +05:30 [INF] HTTP POST /api/offers/validate responded 200 in 1520.8212 ms
+2026-03-08 11:19:44.854 +05:30 [INF] [START] ValidateOfferQuery
+2026-03-08 11:19:45.152 +05:30 [INF] Validating offer 'OFR0002' — Weight=10kg  Distance=10km
+2026-03-08 11:19:45.979 +05:30 [WRN] Offer code 'OFR0002' not found — returning 0% discount
+2026-03-08 11:19:45.980 +05:30 [WRN] [SLOW] ValidateOfferQuery took 1020ms
+2026-03-08 11:19:45.982 +05:30 [INF] [END]   ValidateOfferQuery (1141ms)
+2026-03-08 11:19:46.009 +05:30 [INF] HTTP POST /api/offers/validate responded 200 in 1417.2589 ms
+2026-03-08 11:21:51.764 +05:30 [INF] [START] ValidateOfferQuery
+2026-03-08 11:21:52.088 +05:30 [INF] Validating offer 'OFR0002' — Weight=10kg  Distance=10km
+2026-03-08 11:21:52.850 +05:30 [WRN] Offer code 'OFR0002' not found — returning 0% discount
+2026-03-08 11:21:52.852 +05:30 [WRN] [SLOW] ValidateOfferQuery took 990ms
+2026-03-08 11:21:52.853 +05:30 [INF] [END]   ValidateOfferQuery (1094ms)
+2026-03-08 11:21:52.877 +05:30 [INF] HTTP POST /api/offers/validate responded 200 in 1286.4691 ms
+2026-03-08 11:25:03.039 +05:30 [INF] [START] ValidateOfferQuery
+2026-03-08 11:25:03.325 +05:30 [INF] Validating offer 'OFR0002' — Weight=10kg  Distance=10km
+2026-03-08 11:25:04.163 +05:30 [WRN] Offer code 'OFR0002' not found — returning 0% discount
+2026-03-08 11:25:04.164 +05:30 [WRN] [SLOW] ValidateOfferQuery took 1002ms
+2026-03-08 11:25:04.165 +05:30 [INF] [END]   ValidateOfferQuery (1133ms)
+2026-03-08 11:25:04.195 +05:30 [INF] HTTP POST /api/offers/validate responded 200 in 1335.9427 ms
+2026-03-08 11:28:42.154 +05:30 [INF] [START] ValidateOfferQuery
+2026-03-08 11:28:42.423 +05:30 [INF] Validating offer 'OFR0002' — Weight=10kg  Distance=10km
+2026-03-08 11:28:43.526 +05:30 [WRN] Offer code 'OFR0002' not found — returning 0% discount
+2026-03-08 11:28:43.528 +05:30 [WRN] [SLOW] ValidateOfferQuery took 1266ms
+2026-03-08 11:28:43.530 +05:30 [INF] [END]   ValidateOfferQuery (1382ms)
+2026-03-08 11:28:43.563 +05:30 [INF] HTTP POST /api/offers/validate responded 200 in 1560.9124 ms
+2026-03-08 11:31:36.178 +05:30 [INF] [START] ValidateOfferQuery
+2026-03-08 11:31:36.474 +05:30 [INF] Validating offer 'OFR0002' — Weight=10kg  Distance=10km
+2026-03-08 11:31:37.493 +05:30 [WRN] Offer code 'OFR0002' not found — returning 0% discount
+2026-03-08 11:31:37.494 +05:30 [WRN] [SLOW] ValidateOfferQuery took 1181ms
+2026-03-08 11:31:37.497 +05:30 [INF] [END]   ValidateOfferQuery (1327ms)
+2026-03-08 11:31:37.526 +05:30 [INF] HTTP POST /api/offers/validate responded 200 in 1509.4368 ms
+2026-03-08 11:33:30.927 +05:30 [INF] [START] ValidateOfferQuery
+2026-03-08 11:33:30.931 +05:30 [INF] Validating offer 'OFR0002' — Weight=10kg  Distance=10km
+2026-03-08 11:33:31.089 +05:30 [WRN] Offer code 'OFR0002' not found — returning 0% discount
+2026-03-08 11:33:31.089 +05:30 [INF] [END]   ValidateOfferQuery (162ms)
+2026-03-08 11:33:31.091 +05:30 [INF] HTTP POST /api/offers/validate responded 200 in 175.9757 ms
+2026-03-08 12:40:45.461 +05:30 [INF] [START] ValidateOfferQuery
+2026-03-08 12:40:45.637 +05:30 [INF] Validating offer '0FB0001' — Weight=1kg  Distance=2km
+2026-03-08 12:40:46.154 +05:30 [WRN] Offer code '0FB0001' not found — returning 0% discount
+2026-03-08 12:40:46.154 +05:30 [WRN] [SLOW] ValidateOfferQuery took 617ms
+2026-03-08 12:40:46.155 +05:30 [INF] [END]   ValidateOfferQuery (699ms)
+2026-03-08 12:40:46.170 +05:30 [INF] HTTP POST /api/offers/validate responded 200 in 815.5442 ms
+2026-03-08 12:45:18.135 +05:30 [INF] [START] ValidateOfferQuery
+2026-03-08 12:45:18.139 +05:30 [INF] Validating offer '0FB0001' — Weight=1kg  Distance=2km
+2026-03-08 12:45:18.250 +05:30 [WRN] Offer code '0FB0001' not found — returning 0% discount
+2026-03-08 12:45:18.250 +05:30 [INF] [END]   ValidateOfferQuery (115ms)
+2026-03-08 12:45:18.253 +05:30 [INF] HTTP POST /api/offers/validate responded 200 in 145.6284 ms
+2026-03-08 12:49:58.989 +05:30 [INF] [START] ValidateOfferQuery
+2026-03-08 12:49:59.120 +05:30 [INF] Validating offer '0FB0001' — Weight=1kg  Distance=2km
+2026-03-08 12:49:59.516 +05:30 [WRN] Offer code '0FB0001' not found — returning 0% discount
+2026-03-08 12:49:59.517 +05:30 [INF] [END]   ValidateOfferQuery (531ms)
+2026-03-08 12:49:59.530 +05:30 [INF] HTTP POST /api/offers/validate responded 200 in 618.2658 ms
+2026-03-08 12:51:57.218 +05:30 [INF] [START] ValidateOfferQuery
+2026-03-08 12:51:57.358 +05:30 [INF] Validating offer '0FB0001' — Weight=1kg  Distance=2km
+2026-03-08 12:51:57.814 +05:30 [WRN] Offer code '0FB0001' not found — returning 0% discount
+2026-03-08 12:51:57.815 +05:30 [WRN] [SLOW] ValidateOfferQuery took 543ms
+2026-03-08 12:51:57.816 +05:30 [INF] [END]   ValidateOfferQuery (602ms)
+2026-03-08 12:51:57.831 +05:30 [INF] HTTP POST /api/offers/validate responded 200 in 745.0193 ms
+2026-03-08 12:53:11.213 +05:30 [INF] [START] ValidateOfferQuery
+2026-03-08 12:53:11.216 +05:30 [INF] Validating offer '0FR0001' — Weight=1kg  Distance=2km
+2026-03-08 12:53:11.291 +05:30 [WRN] Offer code '0FR0001' not found — returning 0% discount
+2026-03-08 12:53:11.292 +05:30 [INF] [END]   ValidateOfferQuery (78ms)
+2026-03-08 12:53:11.293 +05:30 [INF] HTTP POST /api/offers/validate responded 200 in 106.5770 ms
+2026-03-08 12:55:45.988 +05:30 [INF] [START] ValidateOfferQuery
+2026-03-08 12:55:45.993 +05:30 [INF] Validating offer '11' — Weight=1kg  Distance=2km
+2026-03-08 12:55:46.003 +05:30 [WRN] Offer code '11' not found — returning 0% discount
+2026-03-08 12:55:46.003 +05:30 [INF] [END]   ValidateOfferQuery (14ms)
+2026-03-08 12:55:46.004 +05:30 [INF] HTTP POST /api/offers/validate responded 200 in 19.4366 ms
+2026-03-08 12:56:16.868 +05:30 [INF] [START] ValidateOfferQuery
+2026-03-08 12:56:16.869 +05:30 [INF] Validating offer '11' — Weight=1kg  Distance=2km
+2026-03-08 12:56:16.876 +05:30 [WRN] Offer code '11' not found — returning 0% discount
+2026-03-08 12:56:16.876 +05:30 [INF] [END]   ValidateOfferQuery (7ms)
+2026-03-08 12:56:16.877 +05:30 [INF] HTTP POST /api/offers/validate responded 200 in 9.3372 ms
+2026-03-08 13:04:50.177 +05:30 [INF] [START] ValidateOfferQuery
+2026-03-08 13:04:50.178 +05:30 [INF] Validating offer '11' — Weight=1kg  Distance=2km
+2026-03-08 13:04:50.245 +05:30 [WRN] Offer code '11' not found — returning 0% discount
+2026-03-08 13:04:50.245 +05:30 [INF] [END]   ValidateOfferQuery (68ms)
+2026-03-08 13:04:50.246 +05:30 [INF] HTTP POST /api/offers/validate responded 200 in 70.2067 ms
+2026-03-08 13:06:28.383 +05:30 [INF] [START] ValidateOfferQuery
+2026-03-08 13:06:28.384 +05:30 [INF] Validating offer '11' — Weight=1kg  Distance=2km
+2026-03-08 13:06:28.393 +05:30 [WRN] Offer code '11' not found — returning 0% discount
+2026-03-08 13:06:28.393 +05:30 [INF] [END]   ValidateOfferQuery (9ms)
+2026-03-08 13:06:28.394 +05:30 [INF] HTTP POST /api/offers/validate responded 200 in 11.4525 ms
+2026-03-08 13:13:13.412 +05:30 [INF] [START] ValidateOfferQuery
+2026-03-08 13:13:13.556 +05:30 [INF] Validating offer '89' — Weight=1kg  Distance=2km
+2026-03-08 13:13:14.009 +05:30 [WRN] Offer code '89' not found — returning 0% discount
+2026-03-08 13:13:14.010 +05:30 [WRN] [SLOW] ValidateOfferQuery took 537ms
+2026-03-08 13:13:14.011 +05:30 [INF] [END]   ValidateOfferQuery (603ms)
+2026-03-08 13:13:14.030 +05:30 [INF] HTTP POST /api/offers/validate responded 200 in 710.5404 ms
+2026-03-08 13:14:28.803 +05:30 [INF] [START] ValidateOfferQuery
+2026-03-08 13:14:29.175 +05:30 [INF] Validating offer '89' — Weight=1kg  Distance=2km
+2026-03-08 13:14:29.878 +05:30 [WRN] Offer code '89' not found — returning 0% discount
+2026-03-08 13:14:29.879 +05:30 [WRN] [SLOW] ValidateOfferQuery took 903ms
+2026-03-08 13:14:29.880 +05:30 [INF] [END]   ValidateOfferQuery (1088ms)
+2026-03-08 13:14:29.903 +05:30 [INF] HTTP POST /api/offers/validate responded 200 in 1391.7909 ms
+2026-03-08 13:17:35.195 +05:30 [INF] [START] ValidateOfferQuery
+2026-03-08 13:17:35.327 +05:30 [INF] Validating offer '12' — Weight=2kg  Distance=3km
+2026-03-08 13:17:35.729 +05:30 [WRN] Offer code '12' not found — returning 0% discount
+2026-03-08 13:17:35.730 +05:30 [INF] [END]   ValidateOfferQuery (537ms)
+2026-03-08 13:17:35.743 +05:30 [INF] HTTP POST /api/offers/validate responded 200 in 635.6262 ms
+2026-03-08 13:19:20.523 +05:30 [INF] [START] ValidateOfferQuery
+2026-03-08 13:19:20.525 +05:30 [INF] Validating offer '111' — Weight=11kg  Distance=22km
+2026-03-08 13:19:20.598 +05:30 [WRN] Offer code '111' not found — returning 0% discount
+2026-03-08 13:19:20.598 +05:30 [INF] [END]   ValidateOfferQuery (75ms)
+2026-03-08 13:19:20.599 +05:30 [INF] HTTP POST /api/offers/validate responded 200 in 106.8411 ms
+2026-03-08 13:19:38.325 +05:30 [INF] [START] ValidateOfferQuery
+2026-03-08 13:19:38.329 +05:30 [INF] Validating offer '111' — Weight=11kg  Distance=22km
+2026-03-08 13:19:38.334 +05:30 [WRN] Offer code '111' not found — returning 0% discount
+2026-03-08 13:19:38.335 +05:30 [INF] [END]   ValidateOfferQuery (10ms)
+2026-03-08 13:19:38.336 +05:30 [INF] HTTP POST /api/offers/validate responded 200 in 15.6054 ms
+2026-03-08 13:28:00.167 +05:30 [INF] [START] ValidateOfferQuery
+2026-03-08 13:28:00.168 +05:30 [INF] Validating offer '656' — Weight=48kg  Distance=96km
+2026-03-08 13:28:00.209 +05:30 [WRN] Offer code '656' not found — returning 0% discount
+2026-03-08 13:28:00.209 +05:30 [INF] [END]   ValidateOfferQuery (42ms)
+2026-03-08 13:28:00.211 +05:30 [INF] HTTP POST /api/offers/validate responded 200 in 44.3880 ms
+2026-03-08 13:29:45.630 +05:30 [INF] [START] ValidateOfferQuery
+2026-03-08 13:29:45.631 +05:30 [INF] Validating offer '99' — Weight=6kg  Distance=96km
+2026-03-08 13:29:45.640 +05:30 [WRN] Offer code '99' not found — returning 0% discount
+2026-03-08 13:29:45.640 +05:30 [INF] [END]   ValidateOfferQuery (10ms)
+2026-03-08 13:29:45.641 +05:30 [INF] HTTP POST /api/offers/validate responded 200 in 11.6956 ms

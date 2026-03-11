@@ -1,0 +1,21 @@
+2026-03-08 14:37:37.372 +05:30 [WRN] Sensitive data logging is enabled. Log entries and exception messages may include sensitive application data; this mode should only be enabled during development.
+2026-03-08 14:38:28.951 +05:30 [INF] [START] GetDeliveriesPagedQuery
+2026-03-08 14:38:31.158 +05:30 [ERR] [ERROR] GetDeliveriesPagedQuery (2208ms)
+AutoMapper.AutoMapperMappingException: Error mapping types.
+
+Mapping types:
+List`1 -> IEnumerable`1
+System.Collections.Generic.List`1[[DeliveryService.Domain.Entities.DeliveryRecord, DeliveryService.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]] -> System.Collections.Generic.IEnumerable`1[[DeliveryService.Application.DTOs.DeliveryRecordDto, DeliveryService.Application, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]
+ ---> System.ArgumentException: DeliveryService.Application.DTOs.DeliveryRecordDto needs to have a constructor with 0 args or only optional args. Validate your configuration for details. (Parameter 'type')
+   at lambda_method164(Closure, Object, IEnumerable`1, ResolutionContext)
+   --- End of inner exception stack trace ---
+   at lambda_method164(Closure, Object, IEnumerable`1, ResolutionContext)
+   at DeliveryService.Application.Queries.GetDeliveriesPagedQueryHandler.Handle(GetDeliveriesPagedQuery q, CancellationToken ct) in C:\Users\laxit-pc\source\repos\CourierDeliverySystem\services\DeliveryService\DeliveryService.Application\Queries\GetDeliveriesPagedQuery.cs:line 36
+   at DeliveryService.Application.Behaviors.PerformanceBehavior`2.Handle(TRequest request, RequestHandlerDelegate`1 next, CancellationToken ct) in C:\Users\laxit-pc\source\repos\CourierDeliverySystem\services\DeliveryService\DeliveryService.Application\Behaviors\PerformanceBehavior.cs:line 23
+   at DeliveryService.Application.Behaviors.ValidationBehavior`2.Handle(TRequest request, RequestHandlerDelegate`1 next, CancellationToken ct) in C:\Users\laxit-pc\source\repos\CourierDeliverySystem\services\DeliveryService\DeliveryService.Application\Behaviors\ValidationBehavior.cs:line 24
+   at DeliveryService.Application.Behaviors.LoggingBehavior`2.Handle(TRequest request, RequestHandlerDelegate`1 next, CancellationToken ct) in C:\Users\laxit-pc\source\repos\CourierDeliverySystem\services\DeliveryService\DeliveryService.Application\Behaviors\LoggingBehavior.cs:line 25
+2026-03-08 14:40:14.992 +05:30 [WRN] Sensitive data logging is enabled. Log entries and exception messages may include sensitive application data; this mode should only be enabled during development.
+2026-03-08 15:06:12.945 +05:30 [WRN] Sensitive data logging is enabled. Log entries and exception messages may include sensitive application data; this mode should only be enabled during development.
+2026-03-08 15:45:23.436 +05:30 [WRN] Sensitive data logging is enabled. Log entries and exception messages may include sensitive application data; this mode should only be enabled during development.
+2026-03-08 15:47:56.256 +05:30 [WRN] Sensitive data logging is enabled. Log entries and exception messages may include sensitive application data; this mode should only be enabled during development.
+2026-03-08 16:09:59.899 +05:30 [WRN] Sensitive data logging is enabled. Log entries and exception messages may include sensitive application data; this mode should only be enabled during development.

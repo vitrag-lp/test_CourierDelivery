@@ -1,0 +1,82 @@
+2026-03-09 09:54:28.188 +05:30 [DBG] [] RequestId: -, PreviousRequestId: -
+Unable to extract configuration for key: X-Forwarded-By and value: Courier.ApiGateway your configuration file is incorrect
+2026-03-09 09:54:28.285 +05:30 [DBG] [] RequestId: -, PreviousRequestId: -
+Unable to extract configuration for key: X-Gateway-Version and value: 1.0 your configuration file is incorrect
+2026-03-09 09:54:28.337 +05:30 [DBG] [] RequestId: -, PreviousRequestId: -
+Unable to extract configuration for key: X-Forwarded-By and value: Courier.ApiGateway your configuration file is incorrect
+2026-03-09 09:54:28.341 +05:30 [DBG] [] RequestId: -, PreviousRequestId: -
+Unable to extract configuration for key: X-Forwarded-By and value: Courier.ApiGateway your configuration file is incorrect
+2026-03-09 09:54:28.342 +05:30 [DBG] [] RequestId: -, PreviousRequestId: -
+Unable to extract configuration for key: X-Forwarded-By and value: Courier.ApiGateway your configuration file is incorrect
+2026-03-09 09:54:28.343 +05:30 [DBG] [] RequestId: -, PreviousRequestId: -
+Unable to extract configuration for key: X-Forwarded-By and value: Courier.ApiGateway your configuration file is incorrect
+2026-03-09 09:54:28.344 +05:30 [DBG] [] RequestId: -, PreviousRequestId: -
+Unable to extract configuration for key: X-Forwarded-By and value: Courier.ApiGateway your configuration file is incorrect
+2026-03-09 09:54:28.345 +05:30 [DBG] [] RequestId: -, PreviousRequestId: -
+Unable to extract configuration for key: X-Forwarded-By and value: Courier.ApiGateway your configuration file is incorrect
+2026-03-09 09:54:28.345 +05:30 [DBG] [] RequestId: -, PreviousRequestId: -
+Unable to extract configuration for key: X-Forwarded-By and value: Courier.ApiGateway your configuration file is incorrect
+2026-03-09 09:54:28.346 +05:30 [DBG] [] RequestId: -, PreviousRequestId: -
+Unable to extract configuration for key: X-Forwarded-By and value: Courier.ApiGateway your configuration file is incorrect
+2026-03-09 09:54:28.347 +05:30 [DBG] [] RequestId: -, PreviousRequestId: -
+Unable to extract configuration for key: X-Forwarded-By and value: Courier.ApiGateway your configuration file is incorrect
+2026-03-09 09:54:28.348 +05:30 [DBG] [] RequestId: -, PreviousRequestId: -
+Unable to extract configuration for key: X-Forwarded-By and value: Courier.ApiGateway your configuration file is incorrect
+2026-03-09 09:54:28.349 +05:30 [DBG] [] RequestId: -, PreviousRequestId: -
+Unable to extract configuration for key: X-Forwarded-By and value: Courier.ApiGateway your configuration file is incorrect
+2026-03-09 09:54:28.350 +05:30 [DBG] [] RequestId: -, PreviousRequestId: -
+Unable to extract configuration for key: X-Forwarded-By and value: Courier.ApiGateway your configuration file is incorrect
+2026-03-09 09:54:28.351 +05:30 [DBG] [] RequestId: -, PreviousRequestId: -
+Unable to extract configuration for key: X-Forwarded-By and value: Courier.ApiGateway your configuration file is incorrect
+2026-03-09 09:54:28.352 +05:30 [DBG] [] RequestId: -, PreviousRequestId: -
+Unable to extract configuration for key: X-Forwarded-By and value: Courier.ApiGateway your configuration file is incorrect
+2026-03-09 09:54:28.353 +05:30 [DBG] [] RequestId: -, PreviousRequestId: -
+Unable to extract configuration for key: X-Forwarded-By and value: Courier.ApiGateway your configuration file is incorrect
+2026-03-09 09:54:28.354 +05:30 [DBG] [] RequestId: -, PreviousRequestId: -
+Unable to extract configuration for key: X-Forwarded-By and value: Courier.ApiGateway your configuration file is incorrect
+2026-03-09 09:54:28.354 +05:30 [DBG] [] RequestId: -, PreviousRequestId: -
+Unable to extract configuration for key: X-Forwarded-By and value: Courier.ApiGateway your configuration file is incorrect
+2026-03-09 09:54:28.355 +05:30 [DBG] [] RequestId: -, PreviousRequestId: -
+Unable to extract configuration for key: X-Forwarded-By and value: Courier.ApiGateway your configuration file is incorrect
+2026-03-09 09:54:29.541 +05:30 [INF] [] Request starting HTTP/2 GET https://localhost:44399/ - null null
+2026-03-09 09:54:30.044 +05:30 [DBG] [04580d8f2175630c7d32f035effd70ca] RequestId: 04580d8f2175630c7d32f035effd70ca, PreviousRequestId: -
+Ocelot pipeline started
+2026-03-09 09:54:30.058 +05:30 [DBG] [04580d8f2175630c7d32f035effd70ca] RequestId: 04580d8f2175630c7d32f035effd70ca, PreviousRequestId: -
+Upstream URL path: /
+2026-03-09 09:54:30.069 +05:30 [WRN] [04580d8f2175630c7d32f035effd70ca] RequestId: 04580d8f2175630c7d32f035effd70ca, PreviousRequestId: -
+DownstreamRouteFinderMiddleware setting pipeline errors because DownstreamRouteFinder returned the following ->
+UnableToFindDownstreamRouteError: Failed to match route configuration for upstream: GET /
+2026-03-09 09:54:30.071 +05:30 [WRN] [04580d8f2175630c7d32f035effd70ca] RequestId: 04580d8f2175630c7d32f035effd70ca, PreviousRequestId: -
+ResponderMiddleware found 1 error ->
+UnableToFindDownstreamRouteError: Failed to match route configuration for upstream: GET /
+Setting error response for request: GET /
+2026-03-09 09:54:30.074 +05:30 [DBG] [04580d8f2175630c7d32f035effd70ca] RequestId: 04580d8f2175630c7d32f035effd70ca, PreviousRequestId: -
+Ocelot pipeline finished
+2026-03-09 09:54:30.083 +05:30 [INF] [04580d8f2175630c7d32f035effd70ca] HTTP GET / → 404  73.3ms
+2026-03-09 09:54:30.090 +05:30 [WRN] [04580d8f2175630c7d32f035effd70ca] ← GET /  404  86ms  CorrelationId=04580d8f2175630c7d32f035effd70ca
+2026-03-09 09:54:30.163 +05:30 [INF] [] Request finished HTTP/2 GET https://localhost:44399/ - 404 null null 626.3299ms
+2026-03-09 10:06:56.128 +05:30 [INF] [] Request starting HTTP/2 GET https://localhost:44399/api/Packages?pageNumber=1&pageSize=20 - null null
+2026-03-09 10:06:56.242 +05:30 [DBG] [33bb95952bb497a1bea27ae64e8880d0] RequestId: 33bb95952bb497a1bea27ae64e8880d0, PreviousRequestId: -
+Ocelot pipeline started
+2026-03-09 10:06:56.244 +05:30 [DBG] [33bb95952bb497a1bea27ae64e8880d0] RequestId: 33bb95952bb497a1bea27ae64e8880d0, PreviousRequestId: -
+Upstream URL path: /api/Packages
+2026-03-09 10:06:56.273 +05:30 [DBG] [33bb95952bb497a1bea27ae64e8880d0] RequestId: 33bb95952bb497a1bea27ae64e8880d0, PreviousRequestId: -
+Downstream templates: /api/packages
+2026-03-09 10:06:56.290 +05:30 [INF] [33bb95952bb497a1bea27ae64e8880d0] RequestId: 33bb95952bb497a1bea27ae64e8880d0, PreviousRequestId: -
+Rate limiting is disabled for route '/api/packages' via the EnableRateLimiting option.
+2026-03-09 10:06:56.296 +05:30 [INF] [33bb95952bb497a1bea27ae64e8880d0] RequestId: 33bb95952bb497a1bea27ae64e8880d0, PreviousRequestId: -
+No authentication is required for the path '/api/Packages' in the route /api/packages.
+2026-03-09 10:06:56.307 +05:30 [DBG] [33bb95952bb497a1bea27ae64e8880d0] RequestId: 33bb95952bb497a1bea27ae64e8880d0, PreviousRequestId: -
+Downstream URL: https://localhost:44398/api/packages?pageNumber=1&pageSize=20
+2026-03-09 10:07:00.238 +05:30 [INF] [33bb95952bb497a1bea27ae64e8880d0] RequestId: 33bb95952bb497a1bea27ae64e8880d0, PreviousRequestId: -
+200 OK status code of request URI: https://localhost:44398/api/packages?pageNumber=1&pageSize=20
+2026-03-09 10:07:00.238 +05:30 [DBG] [33bb95952bb497a1bea27ae64e8880d0] RequestId: 33bb95952bb497a1bea27ae64e8880d0, PreviousRequestId: -
+Setting HTTP response message...
+2026-03-09 10:07:00.249 +05:30 [DBG] [33bb95952bb497a1bea27ae64e8880d0] RequestId: 33bb95952bb497a1bea27ae64e8880d0, PreviousRequestId: -
+No pipeline errors: setting and returning completed response...
+2026-03-09 10:07:00.272 +05:30 [DBG] [33bb95952bb497a1bea27ae64e8880d0] RequestId: 33bb95952bb497a1bea27ae64e8880d0, PreviousRequestId: -
+Ocelot pipeline finished
+2026-03-09 10:07:00.275 +05:30 [WRN] [33bb95952bb497a1bea27ae64e8880d0] HTTP GET /api/Packages → 200  4066.0ms
+2026-03-09 10:07:00.277 +05:30 [INF] [33bb95952bb497a1bea27ae64e8880d0] ← GET /api/Packages  200  4067ms  CorrelationId=33bb95952bb497a1bea27ae64e8880d0
+2026-03-09 10:07:00.279 +05:30 [INF] [] Request finished HTTP/2 GET https://localhost:44399/api/Packages?pageNumber=1&pageSize=20 - 200 null application/json; charset=utf-8 4153.0391ms
+2026-03-09 10:07:00.283 +05:30 [INF] [] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET https://localhost:44399/api/Packages, Response status code: 200

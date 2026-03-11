@@ -1,0 +1,27 @@
+[
+  {
+    "Name": "New Profile",
+    "Projects": [
+      {
+        "Path": "services\\PackageService\\PackageService.Api\\PackageService.Api.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "services\\VehicleService\\VehicleService.Api\\VehicleService.Api.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "gateway\\ApiGateway\\ApiGateway.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "services\\DeliveryService\\DeliveryService.Api\\DeliveryService.Api.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "services\\OfferService\\OfferService.Api\\OfferService.Api.csproj",
+        "Action": "Start"
+      }
+    ]
+  }
+]

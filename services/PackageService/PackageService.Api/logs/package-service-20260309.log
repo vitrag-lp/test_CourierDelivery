@@ -1,0 +1,4 @@
+2026-03-09 10:06:57.123 +05:30 [INF] [START] GetPackagesPagedQuery
+2026-03-09 10:07:00.158 +05:30 [WRN] [SLOW] GetPackagesPagedQuery took 2939ms
+2026-03-09 10:07:00.162 +05:30 [INF] [END]   GetPackagesPagedQuery (3048ms)
+2026-03-09 10:07:00.230 +05:30 [INF] HTTP GET /api/packages responded 200 in 3350.8629 ms
